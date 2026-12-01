@@ -1,0 +1,8093 @@
+{
+  "meta": {
+    "title": "建设工程项目管理刷题",
+    "exam": {
+      "course": "建设工程项目管理",
+      "type": "闭卷",
+      "datetime": "2026-12-03 10:00–12:00",
+      "datetimeNote": "2026年12月3日（周四）10:00–12:00，闭卷"
+    },
+    "sources": [
+      {
+        "id": "1e886515",
+        "name": "进度/双代号时差",
+        "before": {
+          "total": 32,
+          "single": 22,
+          "multi": 10,
+          "fill": 0,
+          "flagged": 6,
+          "no_answer": 2
+        },
+        "afterPrimary": {
+          "total": 26,
+          "single": 22,
+          "multi": 4,
+          "fill": 0
+        },
+        "filterCount": 26
+      },
+      {
+        "id": "36220402",
+        "name": "安全管理",
+        "before": {
+          "total": 15,
+          "single": 14,
+          "multi": 1,
+          "fill": 0,
+          "flagged": 2,
+          "no_answer": 0
+        },
+        "afterPrimary": {
+          "total": 15,
+          "single": 14,
+          "multi": 1,
+          "fill": 0
+        },
+        "filterCount": 15
+      },
+      {
+        "id": "49ad186a",
+        "name": "组织与管理",
+        "before": {
+          "total": 46,
+          "single": 30,
+          "multi": 16,
+          "fill": 0,
+          "flagged": 0,
+          "no_answer": 0
+        },
+        "afterPrimary": {
+          "total": 45,
+          "single": 30,
+          "multi": 15,
+          "fill": 0
+        },
+        "filterCount": 46
+      },
+      {
+        "id": "535de96e",
+        "name": "填空综合",
+        "before": {
+          "total": 7,
+          "single": 0,
+          "multi": 0,
+          "fill": 7,
+          "flagged": 0,
+          "no_answer": 0
+        },
+        "afterPrimary": {
+          "total": 7,
+          "single": 0,
+          "multi": 0,
+          "fill": 7
+        },
+        "filterCount": 7
+      },
+      {
+        "id": "6b9dffa6",
+        "name": "综合练习",
+        "before": {
+          "total": 40,
+          "single": 38,
+          "multi": 2,
+          "fill": 0,
+          "flagged": 3,
+          "no_answer": 0
+        },
+        "afterPrimary": {
+          "total": 10,
+          "single": 10,
+          "multi": 0,
+          "fill": 0
+        },
+        "filterCount": 40
+      },
+      {
+        "id": "a5133470",
+        "name": "成本控制",
+        "before": {
+          "total": 24,
+          "single": 20,
+          "multi": 4,
+          "fill": 0,
+          "flagged": 0,
+          "no_answer": 0
+        },
+        "afterPrimary": {
+          "total": 24,
+          "single": 20,
+          "multi": 4,
+          "fill": 0
+        },
+        "filterCount": 24
+      },
+      {
+        "id": "c473ba3d",
+        "name": "进度控制",
+        "before": {
+          "total": 35,
+          "single": 26,
+          "multi": 9,
+          "fill": 0,
+          "flagged": 0,
+          "no_answer": 0
+        },
+        "afterPrimary": {
+          "total": 35,
+          "single": 26,
+          "multi": 9,
+          "fill": 0
+        },
+        "filterCount": 35
+      },
+      {
+        "id": "ca836411",
+        "name": "第一章 组织与管理",
+        "before": {
+          "total": 48,
+          "single": 40,
+          "multi": 8,
+          "fill": 0,
+          "flagged": 0,
+          "no_answer": 0
+        },
+        "afterPrimary": {
+          "total": 43,
+          "single": 35,
+          "multi": 8,
+          "fill": 0
+        },
+        "filterCount": 43
+      }
+    ],
+    "counts": {
+      "beforeTotal": 247,
+      "afterTotal": 205,
+      "single": 157,
+      "multi": 41,
+      "fill": 7,
+      "flagged": 12
+    },
+    "dedupDropped": 42
+  },
+  "questions": [
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "1",
+      "type": "single",
+      "stem": "关于施工方项目管理的说法，正确的是 （ ）。",
+      "options": {
+        "A": "可以用工程施工总承包管理模",
+        "B": "项目的整体利益和施工方本身的利益是对立关系",
+        "C": "施工方项目管理工作涉及项目实施阶段的全过程",
+        "D": "施工方项目管理的目标应根据其生产和经营的情况确定"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q001",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "1"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "2",
+      "type": "single",
+      "stem": "关于施工总承包管理方责任的说法，正确的是（ ）。",
+      "options": {
+        "A": "承担施工任务并对其质量负责",
+        "B": "与分包方和供货方直接签订合同",
+        "C": "承担对分包方的组织和管理责任",
+        "D": "负责组织和指挥总承包单位的施工"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q002",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "2"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "3",
+      "type": "single",
+      "stem": "建设工程施工管理是多个环节组成的过程，第一个环节的工作是（ ）。",
+      "options": {
+        "A": "提出问题",
+        "B": "决策",
+        "C": "执行",
+        "D": "检查"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q003",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "3"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "4",
+      "type": "single",
+      "stem": "建设工程施工方进度目标能否实现的决定性因素是（ ）。",
+      "options": {
+        "A": "项目经理",
+        "B": "组织体系",
+        "C": "施工方案",
+        "D": "信息技术"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "ca836411",
+          "sourceName": "第一章 组织与管理",
+          "sourceNum": "11",
+          "answer": [
+            "B"
+          ]
+        }
+      ],
+      "id": "q004",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "4"
+        },
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "11"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "5",
+      "type": "single",
+      "stem": "根据《环境管理体系要求及使用指南》，PDCA 循环中“A”环节指的是（ ）",
+      "options": {
+        "A": "策划",
+        "B": "支持和运行",
+        "C": "改进",
+        "D": "绩效评价"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "ca836411",
+          "sourceName": "第一章 组织与管理",
+          "sourceNum": "12",
+          "answer": [
+            "C"
+          ]
+        }
+      ],
+      "id": "q005",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "5"
+        },
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "12"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "6",
+      "type": "single",
+      "stem": "下列建设工程施工方进度控制的措施中，属于技术措施的是（ ）。",
+      "options": {
+        "A": "重视信息技术在进度控制中的应用",
+        "B": "采用网络计划方法编制进度计划",
+        "C": "分析工程设计变更的必要性和可能性",
+        "D": "编制与进度相适应的资源需求计划"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "ca836411",
+          "sourceName": "第一章 组织与管理",
+          "sourceNum": "13",
+          "answer": [
+            "C"
+          ]
+        }
+      ],
+      "id": "q006",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "6"
+        },
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "13"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "7",
+      "type": "single",
+      "stem": "在建设工程施工过程的质量验收中，检验批的合格质量主要取决于（ ）。",
+      "options": {
+        "A": "主控项目的检验结果",
+        "B": "资料检查完成、合格和主控项目检验结果",
+        "C": "主控项目和一般项目的检验结果",
+        "D": "资料检查完整、合格和一般项目的检验结果"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "ca836411",
+          "sourceName": "第一章 组织与管理",
+          "sourceNum": "16",
+          "answer": [
+            "C"
+          ]
+        }
+      ],
+      "id": "q007",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "7"
+        },
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "16"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "8",
+      "type": "single",
+      "stem": "根据《生产安全事故报告和调查处理条例》，下列建设工程施工生产安全事故中，属于重大事故的是（ ）。",
+      "options": {
+        "A": "某基坑发生透水事件，造成直接经济损失 5000 万元，没有人员伤亡",
+        "B": "某拆除工程安全事故，造成直接经济损失 1000 万元，45 人重伤",
+        "C": "某建设工程脚手架倒塌，造成直接经济损失 960 万元，8 人重伤",
+        "D": "某建设工程提前拆模导致结构坍塌，造成 35 人死亡，直接经济损失 4500 万元"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "重大事故判定参考（原文件批注）：死亡 10–30 人，重伤 50–100 人，或直接经济损失 5000 万元–1 亿元。",
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [
+        "原文件在题干后附有判定参考：死亡 10–30 人，重伤 50–100 人，直接经济损失 5000 万–1 亿元（重大事故）。"
+      ],
+      "alsoIn": [],
+      "id": "q008",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "8"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "9",
+      "type": "single",
+      "stem": "下列影响建设工程施工质量的因素中，作为施工质量控制基本出发点的因素是（ ）。",
+      "options": {
+        "A": "人",
+        "B": "机械",
+        "C": "材料",
+        "D": "环境"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "26",
+          "answer": [
+            "A"
+          ]
+        }
+      ],
+      "id": "q009",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "9"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "26"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "10",
+      "type": "single",
+      "stem": "关于建设工程项目管理的说法，正确的是（ ）。",
+      "options": {
+        "A": "业主方是建设工程项目生产过程的总集成者，工程总承包方是建设工程项目生产过程中的总组织者",
+        "B": "建设项目总承包方的项目管理工作不涉及项目设计准备阶段",
+        "C": "供货方的项目管理的目标包括供货的成本目标、供货的进度和质量目标",
+        "D": "建设项目过程总承包方管理的目标只包括总承包方的成本目标、项目的进度和质量目标"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "ca836411",
+          "sourceName": "第一章 组织与管理",
+          "sourceNum": "27",
+          "answer": [
+            "C"
+          ]
+        }
+      ],
+      "id": "q010",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "10"
+        },
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "27"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "14",
+      "type": "single",
+      "stem": "关于施工企业质量管理体系文件构成的说法正确的是（ ）。",
+      "options": {
+        "A": "质量计划是纲领性文件",
+        "B": "质量记录应阐述企业质量目标和方针",
+        "C": "质量手册应阐述项目各阶段的质量责任和权限",
+        "D": "程序文件是质量手册的支持性文件"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q011",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "14"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "15",
+      "type": "single",
+      "stem": "建设工程施工过程中对分部工程质量验收时，应该给出综合质量评价的检查项目是（ ）。",
+      "options": {
+        "A": "分项工程质量验收",
+        "B": "质量控制资料验收",
+        "C": "主体结构功能检测",
+        "D": "观感质量验收"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q012",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "15"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "17",
+      "type": "single",
+      "stem": "建设工程施工质量保证体系运行的主线是（ ）。",
+      "options": {
+        "A": "过程管理",
+        "B": "质量计划",
+        "C": "PDCA 循环",
+        "D": "质量手册"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q013",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "17"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "18",
+      "type": "single",
+      "stem": "对施工方而言，建设工程项目管理的“费用目标”是指项目的（ ）。",
+      "options": {
+        "A": "投资目标",
+        "B": "成本目标",
+        "C": "财务目标",
+        "D": "经营目标"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q014",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "18"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "19",
+      "type": "single",
+      "stem": "某项目部根据项目特点制定了投资控制、进度控制、合同管理、付款和设计变更等工作流程，这些工作流程组织属于（ ）。",
+      "options": {
+        "A": "物质流程组织",
+        "B": "管理工作流程组织",
+        "C": "信息处理工作流程组织",
+        "D": "施工工作流程组织"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q015",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "19"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "20",
+      "type": "single",
+      "stem": "项目部对施工进度滞后问题，提出了落实管理人员责任、优化工作流程、改进施工方法、强化奖惩机制等措施，其中属于技术措施的是（ ）。",
+      "options": {
+        "A": "落实管理人员责任",
+        "B": "优化工作流程",
+        "C": "改进施工方法",
+        "D": "强化奖惩机制"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q016",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "20"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "21",
+      "type": "single",
+      "stem": "企业质量管理体系的文件中，在实施和保持质量体系过程中要长期遵循的纲领性文件是（ ）。",
+      "options": {
+        "A": "作业指导书",
+        "B": "质量计划",
+        "C": "质量记录",
+        "D": "质量手册"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q017",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "21"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "22",
+      "type": "single",
+      "stem": "当工程质量缺陷经加固、返工处理后仍无法保证达到规定的安全要求，但没有完全丧失使用功能时，适宜采用的处理方法是（ ）。",
+      "options": {
+        "A": "不作处理",
+        "B": "报废处理",
+        "C": "返修处理",
+        "D": "限制使用"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q018",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "22"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "23",
+      "type": "single",
+      "stem": "下列施工方案进度控制的措施中，属于组织措施的是（ ）。",
+      "options": {
+        "A": "优化工程施工方案",
+        "B": "制定进度控制工作流程",
+        "C": "应用 BIM 信息模型",
+        "D": "采用网络计划技术"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q019",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "23"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "24",
+      "type": "single",
+      "stem": "关于政府质量监督性质与权限的说法，正确的是（ ）。",
+      "options": {
+        "A": "政府质量监督机构应对质量检测单位的工程质量行为进行监督",
+        "B": "政府质量监督机构有权颁发施工企业资质证书",
+        "C": "政府质量监督属于行政调解行为",
+        "D": "工程质量监督的具体工作必须由当地人民政府建设主管部门实施"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q020",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "24"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "28",
+      "type": "single",
+      "stem": "某施工企业组织结构如下图，关于该组织结构模式的说法，正确的是（ ）。",
+      "options": {
+        "A": "每一项纵向和横向交汇处的工作只有一个指令源",
+        "B": "当纵向和横向工作部门的指令发生矛盾时，以横向部门指令为主",
+        "C": "当纵向和横向工作部门的指令发生矛盾时，由总经理进行决策",
+        "D": "当纵向和横向工作部门的指令发生矛盾时，以纵向部门指令为主"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": "img/ca83.png",
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q021",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "28"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "29",
+      "type": "single",
+      "stem": "某工程混凝土浇筑过程中发生脚手架倒塌，造成 11 名施工人员当场死亡，此次工程质量事故等级应认定为（ ）。",
+      "options": {
+        "A": "特别重大事故",
+        "B": "重大事故",
+        "C": "较大事故",
+        "D": "一般事故"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q022",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "29"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "30",
+      "type": "single",
+      "stem": "下列施工方进度控制的措施中，属于组织措施的是（ ）。",
+      "options": {
+        "A": "应用工程网络技术编制进度计划",
+        "B": "重视信息技术的应用",
+        "C": "优选施工方案",
+        "D": "编制进度控制工作流程"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q023",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "30"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "31",
+      "type": "single",
+      "stem": "影响施工质量的五大要素是指人、材料、机械以及（ ）。",
+      "options": {
+        "A": "方法与环境",
+        "B": "方法与设计方案",
+        "C": "投资额与合同工期",
+        "D": "投资额与环境"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "27",
+          "answer": [
+            "A"
+          ]
+        }
+      ],
+      "id": "q024",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "31"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "27"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "33",
+      "type": "single",
+      "stem": "项目管理任务分工表是（ ）的一部分。",
+      "options": {
+        "A": "项目组织设计文件",
+        "B": "项目结构分解",
+        "C": "项目工作流程",
+        "D": "项目管理职能分工"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q025",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "33"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "34",
+      "type": "single",
+      "stem": "某工程施工过程中，为了纠正出现的进度偏差，承包人采取了夜间加班和增加劳动力投入措施，该措施属 于纠偏措施中的（ ）。",
+      "options": {
+        "A": "技术措施",
+        "B": "经济措施",
+        "C": "组织措施",
+        "D": "合同措施"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [
+        "原文件本题与上一题均编号为 34，其后题号跳至 44（35–43 未出现在本文件中）。"
+      ],
+      "alsoIn": [],
+      "id": "q026",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "34"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "34",
+      "type": "single",
+      "stem": "某工程施工过程中，承包人未通知监理人检查，私自对某隐蔽部位进行了覆盖，监理人指示承包人揭开检 查，经检查该隐蔽部位质量符合合同要求。依据《标准施工招标文件》，由此增加的费用和（或）延误的工期 应由（ ）承担。",
+      "options": {
+        "A": "发包人",
+        "B": "监理人",
+        "C": "承包人",
+        "D": "分包人"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q027",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "34"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "44",
+      "type": "single",
+      "stem": "下列施工质量的工作中，属于事前质量控制的是（ ）。",
+      "options": {
+        "A": "隐蔽工程的检查",
+        "B": "工程质量事故的处理",
+        "C": "分析可能导致质量问题的因素并制定预防措施",
+        "D": "现场材料抽检或试验"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "28",
+          "answer": [
+            "C"
+          ]
+        }
+      ],
+      "id": "q028",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "44"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "28"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "45",
+      "type": "single",
+      "stem": "在影响施工质量的五大主要因素中，建设主管部门推广的高性能混凝土技术，属于（ ）的因素。",
+      "options": {
+        "A": "环境",
+        "B": "材料",
+        "C": "机械",
+        "D": "方法"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "29",
+          "answer": [
+            "D"
+          ]
+        }
+      ],
+      "id": "q029",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "45"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "29"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "46",
+      "type": "single",
+      "stem": "施工现场照明条件属于影响施工质量环境因素中的（ ）。",
+      "options": {
+        "A": "自然环境因素",
+        "B": "施工质量管理环境因素",
+        "C": "技术环境因素",
+        "D": "作业环境因素"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "30",
+          "answer": [
+            "D"
+          ]
+        }
+      ],
+      "id": "q030",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "46"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "30"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "47",
+      "type": "single",
+      "stem": "根据《建筑工程施工质量验收统一标准》（GB50300-2013），以下关于建筑工程质量验收的项目划分说法 正确的是（ ）。",
+      "options": {
+        "A": "建筑工程施工质量验收应划分为单项工程、单位工程、分部工程、分项工程和检验批",
+        "B": "分部工程主要是按照工种、材料、施工工艺、设备类别等进行划分",
+        "C": "具备独立的施工条件并能形成独立使用功能的建筑物或者构筑物为一个单位工程",
+        "D": "检验批可根据专业性质划分"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q031",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "47"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "48",
+      "type": "single",
+      "stem": "下列选项中，（ ）不是竣工质量验收的条件。",
+      "options": {
+        "A": "完成工程设计和合同约定的各项内容",
+        "B": "有监理单位出具的质量评估报告",
+        "C": "建设单位已按合同约定支付工程款",
+        "D": "质量监督机构出具的质量检查报告"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "32",
+          "answer": [
+            "D"
+          ]
+        }
+      ],
+      "id": "q032",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "48"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "32"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "49",
+      "type": "single",
+      "stem": "某工程由于操作者不按照操作规程实施操作，导致质量问题频发，最终导致一栋宿舍楼施工至主体 3 层时阳台倒塌，死亡 3 人，直接经济损失 100 万元，则该起质量事故属于（ ）。",
+      "options": {
+        "A": "特别重大事故",
+        "B": "较大事故",
+        "C": "重大事故",
+        "D": "一般事故"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q033",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "49"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "52",
+      "type": "single",
+      "stem": "施工现场平面和空间环境条件属于影响施工质量的（ ）。",
+      "options": {
+        "A": "技术方法因素",
+        "B": "施工现场的自然环境因素",
+        "C": "施工质量的管理环境因素",
+        "D": "施工作业环境因素"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": true,
+      "flagReason": [
+        "不同文件答案不一致：主用《第一章 组织与管理》答案 D；《综合练习》第33题为 B。未擅改，请对照教材。"
+      ],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "33",
+          "answer": [
+            "B"
+          ]
+        }
+      ],
+      "id": "q034",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "52"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "33"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "53",
+      "type": "single",
+      "stem": "关于建设工程项目施工质量验收的说法，正确的是（ ）。",
+      "options": {
+        "A": "分项工程、分部工程应由专业监理工程师组织验收",
+        "B": "分部工程的质量验收在分项工程验收的基础上进行",
+        "C": "分项工程是工程验收的最小单元",
+        "D": "分部工程所含全部分项工程质量验收合格，即可认为该分部工程验收合格"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "31",
+          "answer": [
+            "B"
+          ]
+        }
+      ],
+      "id": "q035",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "53"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "31"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "25",
+      "type": "multi",
+      "stem": "下列施工方进度控制的措施中，属于管理措施的有（ ）。",
+      "options": {
+        "A": "构建施工进度控制的组织体系",
+        "B": "用工程网络计划技术进行进度管理",
+        "C": "编制与施工进度相适应的资源需求计划",
+        "D": "选择合理的合同结构",
+        "E": "采取进度风险的管理措施"
+      },
+      "answer": [
+        "B",
+        "D",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q036",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "25"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "26",
+      "type": "multi",
+      "stem": "下列影响施工质量的因素中，属于材料因素的有（ ）。",
+      "options": {
+        "A": "建筑构配件",
+        "B": "新型模板",
+        "C": "计量器具",
+        "D": "工程设备",
+        "E": "安全防护设施"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q037",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "26"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "32",
+      "type": "multi",
+      "stem": "在 PDCA 循环中，对实施环节表述正确的是（ ）。",
+      "options": {
+        "A": "是质量管理的第一步",
+        "B": "在实施这一环节中，首先要做好计划的交底和落实",
+        "C": "按计划规定的方法及要求展开施工作业技术活动",
+        "D": "在实施这一环节中，首先要做好计划的执行",
+        "E": "应进行计划行动方案的交底工作"
+      },
+      "answer": [
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q038",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "32"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "50",
+      "type": "multi",
+      "stem": "关于建设工程项目管理的说法，正确的有（ ）。",
+      "options": {
+        "A": "项目决策阶段的主要任务是确定项目的定义",
+        "B": "项目实施阶段的主要任务是实现项目的目标",
+        "C": "项目的策划指的是项目目标控制前的策划和准备工作",
+        "D": "“项目开始至项目完成”包括了项目的决策、实施阶段",
+        "E": "同一项目的目标内涵对项目的各参与单位来说是相同的"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q039",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "50"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "51",
+      "type": "multi",
+      "stem": "下列选项中，属于事中控制的是（ ）。",
+      "options": {
+        "A": "发现质量方面的缺陷，并通过分析提出改进措施",
+        "B": "对质量活动的行为约束",
+        "C": "对质量活动过程和结果监督控制",
+        "D": "重点是对工序质量、工作质量和质量控制点的控制",
+        "E": "设置质量管理点，落实质量责任"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q040",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "51"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "54",
+      "type": "multi",
+      "stem": "下列项目管理工作中，属于施工方项目管理任务的有（ ）。",
+      "options": {
+        "A": "施工质量控制",
+        "B": "施工成本控制",
+        "C": "施工进度控制",
+        "D": "项目总投资管理",
+        "E": "施工安全管理"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q041",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "54"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "55",
+      "type": "multi",
+      "stem": "关于项目结构图和组织结构图的说法，正确的有（ ）。",
+      "options": {
+        "A": "项目结构图中，矩形框表示工作任务",
+        "B": "项目结构图中，用双向箭线连接矩形框",
+        "C": "组织结构图中，用直线连接矩形框",
+        "D": "组织结构图中，矩形框表示工作部门",
+        "E": "项目结构图和组织结构图都是组织工具"
+      },
+      "answer": [
+        "A",
+        "D",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q042",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "55"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "ca836411",
+      "sourceName": "第一章 组织与管理",
+      "sourceNum": "56",
+      "type": "multi",
+      "stem": "下列属于企业质量管理体系原则的是（ ）。",
+      "options": {
+        "A": "以产品为关注焦点",
+        "B": "领导作用",
+        "C": "全员积极参与",
+        "D": "过程方法",
+        "E": "循证决策"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q043",
+      "sources": [
+        {
+          "id": "ca836411",
+          "name": "第一章 组织与管理",
+          "num": "56"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "3",
+      "type": "single",
+      "stem": "建设工程项目的全寿命周期包括项目的（ ）",
+      "options": {
+        "A": "可行性研究阶段、设计阶段、施工阶段",
+        "B": "可行性研究阶段、施工阶段、使用阶段",
+        "C": "决策阶段、实施阶段、保修阶段",
+        "D": "决策阶段、实施阶段、使用阶段"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "10",
+          "answer": [
+            "D"
+          ]
+        }
+      ],
+      "id": "q044",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "3"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "10"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "6",
+      "type": "single",
+      "stem": "按照建设工程项目不同参与方的工作性质和组织特征划分的项目管理类型，施工方的项目管理不包括（ ）的项目管理。",
+      "options": {
+        "A": "施工总承包方",
+        "B": "建设项目总承包方",
+        "C": "施工总承包管理方",
+        "D": "施工分包方"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q045",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "6"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "7",
+      "type": "single",
+      "stem": "建设工程项目管理就是自项目开始到完成，通过（ ）使项目目标得以实现。",
+      "options": {
+        "A": "项目策划和项目组织",
+        "B": "项目控制和项目协调",
+        "C": "项目组织和项目控制",
+        "D": "项目策划和项目控制"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q046",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "7"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "9",
+      "type": "single",
+      "stem": "建设工程项目的组织结构如采用矩阵组织结构模式，则每一个工作部门的指令源有（ ）个。",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "11",
+          "answer": [
+            "B"
+          ]
+        }
+      ],
+      "id": "q047",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "9"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "11"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "13",
+      "type": "single",
+      "stem": "线性组织结构的特点是（ ）。",
+      "options": {
+        "A": "每一个工作部门只有一个直接的下级部门",
+        "B": "每一个工作部门只有一个直接的上级部门",
+        "C": "谁的级别高，就听谁的指令",
+        "D": "可以越级指挥或请示"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "14",
+          "answer": [
+            "B"
+          ]
+        }
+      ],
+      "id": "q048",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "13"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "14"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "14",
+      "type": "single",
+      "stem": "某建设工程项目的规模不大，参与单位不多，为提高管理效率，避免出现矛盾指令，宜采用（ ）模式。",
+      "options": {
+        "A": "线性组织结构",
+        "B": "混合组织结构",
+        "C": "矩阵组织结构",
+        "D": "智能组织结构"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [
+        "原文选项为「智能组织结构」，通行教材用语多为「职能组织结构」"
+      ],
+      "alsoIn": [],
+      "id": "q049",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "14"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "15",
+      "type": "single",
+      "stem": "为了加快施工进度，施工协调部门根据项目经理的要求，落实有关夜间施工条件、组织夜间施工的工作，属于管理职能中的（ ）环节。",
+      "options": {
+        "A": "执行",
+        "B": "检查",
+        "C": "决策",
+        "D": "筹划"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q050",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "15"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "16",
+      "type": "single",
+      "stem": "某项工程采用建设工程目总承包模式，业主依据总承包合同约定，委托一家装饰装修单位分包该工程项目的装饰装修任务，则该装饰装修单位应对（ ）负责。",
+      "options": {
+        "A": "业主",
+        "B": "项目总承包单位",
+        "C": "工程监理单位",
+        "D": "质量监督机构"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q051",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "16"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "19",
+      "type": "single",
+      "stem": "施工总承包模式与施工总承包管理模式的相同之处在于（ ）。",
+      "options": {
+        "A": "项目建设周期",
+        "B": "总包单位对分包单位的管理责任",
+        "C": "业主对分包单位的付款方式",
+        "D": "业主对分包单位的选择和认可权限"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q052",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "19"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "21",
+      "type": "single",
+      "stem": "某建设工程项目采用施工总承包管理模式，若施工总承包管理单位想承担部分工程的施工任务， 则应（ ）。",
+      "options": {
+        "A": "通过投标竞争取得施工任务",
+        "B": "通过项目业主委托取得施工任务",
+        "C": "自行决定便可取得施工任务",
+        "D": "通过施工总承包单位委托取得施工任务"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q053",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "21"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "23",
+      "type": "single",
+      "stem": "在施工总承包管理模式下，施工项目总体管理和目标控制的责任由（ ）承担。",
+      "options": {
+        "A": "业主",
+        "B": "分包单位",
+        "C": "施工总承包管理单位",
+        "D": "施工总承包单位"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q054",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "23"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "24",
+      "type": "single",
+      "stem": "可以接受业主方、施工方、供货方或建设项目工程总承包方的委托，提供代表委托方利益的项目管理服务的组织是（ ）。",
+      "options": {
+        "A": "设计单位",
+        "B": "建设单位",
+        "C": "项目管理咨询企业",
+        "D": "房地产公司"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q055",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "24"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "25",
+      "type": "single",
+      "stem": "建设工程项目管理规划是指导项目管理工作的（ ）文件",
+      "options": {
+        "A": "标准性",
+        "B": "操作性",
+        "C": "示范性",
+        "D": "纲领性"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q056",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "25"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "26",
+      "type": "single",
+      "stem": "建设工程项目管理规划是指导项目管理工作的（ ）文件。",
+      "options": {
+        "A": "操作性",
+        "B": "实施性",
+        "C": "纲领性",
+        "D": "作业性"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q057",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "26"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "27",
+      "type": "single",
+      "stem": "按照《建设工程项目管理规范》（GB/T50326-2006），项目管理规划为（ ）。",
+      "options": {
+        "A": "项目管理规划策划和项目管理实施规划",
+        "B": "项目管理决策大纲和项目管理实施规划",
+        "C": "项目管理规划大纲和项目管理实施规划",
+        "D": "项目管理决策策划和项目管理实施规划"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q058",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "27"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "28",
+      "type": "single",
+      "stem": "在应用动态控制原理控制建设工程项目目标时，调整项目管理班子人员属于（ ）措施。",
+      "options": {
+        "A": "组织",
+        "B": "合同",
+        "C": "经济",
+        "D": "技术"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q059",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "28"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "29",
+      "type": "single",
+      "stem": "施工项目经理检查施工进度时，发现施工进度滞后是由于其自身材料采购的原因造成的，则为纠正进度偏差可以采取的组织措施是（ ）",
+      "options": {
+        "A": "调整采购部门管理人员",
+        "B": "调整材料采购价格",
+        "C": "增加材料采购的资金投入",
+        "D": "变更材料采购合同"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q060",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "29"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "31",
+      "type": "single",
+      "stem": "在某大型工程项目的施工过程中，由于“下情不能上传，上情不能下达”，导致项目经理不能及时作出正确决策，拖延了工期，为了加快施工进度，项目经理修正了信息传递工作流程。这种纠偏措施属于动态控制的（ ）。",
+      "options": {
+        "A": "技术措施",
+        "B": "管理措施",
+        "C": "经济措施",
+        "D": "组织措施"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q061",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "31"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "32",
+      "type": "single",
+      "stem": "在建设工程项目施工中处于中心地位，对建设工程项目施工负责有全面管理责任的是（ ）。",
+      "options": {
+        "A": "项目总监理工程师",
+        "B": "派驻施工现场的业主代表",
+        "C": "施工企业项目经理",
+        "D": "施工现场技术负责人"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q062",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "32"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "33",
+      "type": "single",
+      "stem": "取得建造师注册证书的人员是否担任工程项目施工的项目经理，应由（ ）决定。",
+      "options": {
+        "A": "政府主管部门",
+        "B": "业主",
+        "C": "施工企业",
+        "D": "行业协会"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q063",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "33"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "34",
+      "type": "single",
+      "stem": "施工企业人力资源管理的任务包括（ ）",
+      "options": {
+        "A": "团队建设",
+        "B": "信息发布",
+        "C": "变更控制",
+        "D": "沟通规划"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q064",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "34"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "36",
+      "type": "single",
+      "stem": "在本企业法定代表人授权范围内，建设工程施工方项目经理的管理权力包括（ ）。",
+      "options": {
+        "A": "调配企业人力及机械设备",
+        "B": "调整项目投资目标",
+        "C": "审定危险性较大的工程专项施工方案",
+        "D": "调整项目技术负责人"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q065",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "36"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "37",
+      "type": "single",
+      "stem": "根据《建设工程项目管理规范》(GB/T50326-2006)，施工方项目经理的管理权限包括（ ）等。",
+      "options": {
+        "A": "主持项目的投标工作",
+        "B": "组建工程项目经理部",
+        "C": "制订项目经理部内部计酬办法",
+        "D": "选择具有相应资质的分包人"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q066",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "37"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "38",
+      "type": "single",
+      "stem": "按照我国现行管理体制，施工方项目经理（ ）。",
+      "options": {
+        "A": "是施工企业法定代表人",
+        "B": "是施工企业法定代表人在工程项目上的代表人",
+        "C": "是一个技木岗位，而不是管理岗位",
+        "D": "须在企业项目管理部领导下主持项目管理工作"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q067",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "38"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "39",
+      "type": "single",
+      "stem": "建筑施工企业项目经理在承担工程项目施工管理工作中，行使的管理权力有（ ）。",
+      "options": {
+        "A": "调配并管理进入工程项目的各种生产要素",
+        "B": "负责组建项目经理部",
+        "C": "执行项目承包合同约定的应由项目经理负责履行的各项条款",
+        "D": "负责选择并使用具有相应资质的分包人"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q068",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "39"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "40",
+      "type": "single",
+      "stem": "建筑施工企业项目经理是受企业（ ）委托对工程项目施工过程全面负责的项目管理者。",
+      "options": {
+        "A": "董事会",
+        "B": "总工程师",
+        "C": "法定代表人",
+        "D": "股东代表大会"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q069",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "40"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "43",
+      "type": "single",
+      "stem": "建设工程项目风险可分为组织风险、经济与管理风险、工程环境风险和技术风险等，下列风险因素中属于技术风险的是（ ）。",
+      "options": {
+        "A": "事故防范计划",
+        "B": "现场防火设施",
+        "C": "工程设计文件",
+        "D": "一般技工的能力"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q070",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "43"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "44",
+      "type": "single",
+      "stem": "下列工程项目风险管理工作中，属于风险识别阶段的工作是（ ）。",
+      "options": {
+        "A": "分析各种风险的损失量",
+        "B": "分析各种风险因素发生的概率",
+        "C": "确定风险因素",
+        "D": "对风险进行监控"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q071",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "44"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "45",
+      "type": "single",
+      "stem": "下列风险因素中，属于组织风险的是（ ）。",
+      "options": {
+        "A": "工程资金供应的条件",
+        "B": "现场防火设施的可用性",
+        "C": "施工方案",
+        "D": "业主方人员的能力"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q072",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "45"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "46",
+      "type": "single",
+      "stem": "向工程监理单位委托建设工程项目监理任务的单位是（ ）",
+      "options": {
+        "A": "政府主管部门",
+        "B": "质量监督机构",
+        "C": "项目法人",
+        "D": "项目总承包方"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q073",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "46"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "1",
+      "type": "multi",
+      "stem": "建设工程项目的实施阶段包括（ ）",
+      "options": {
+        "A": "设计阶段",
+        "B": "设计准备阶段",
+        "C": "可行性研究性阶段",
+        "D": "施工阶段",
+        "E": "动用前准备阶段"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q074",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "1"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "2",
+      "type": "multi",
+      "stem": "在建设工程项目各参与单位中，需对项目总投资或总造价进行目标管理的单位有（ ）",
+      "options": {
+        "A": "业主方",
+        "B": "设计方",
+        "C": "施工方",
+        "D": "供货方",
+        "E": "项目总承包方"
+      },
+      "answer": [
+        "A",
+        "B",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q075",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "2"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "4",
+      "type": "multi",
+      "stem": "设计方的项目管理工作主要在建设工程项目设计阶段进行，但也会涉及（ ）等阶段",
+      "options": {
+        "A": "决策",
+        "B": "施工",
+        "C": "动用前准备",
+        "D": "保修",
+        "E": "运营"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q076",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "4"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "5",
+      "type": "multi",
+      "stem": "在建设工程项目管理中，管理目标中包含项目总投资目标的单位有（ ）。",
+      "options": {
+        "A": "建设工程项目总承包单位",
+        "B": "业主委托的工程咨询单位",
+        "C": "业主委托的工程监理单位",
+        "D": "设计单位",
+        "E": "施工单位"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q077",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "5"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "8",
+      "type": "multi",
+      "stem": "建设项目工程总承包方的项目管理目标包括（ ）。",
+      "options": {
+        "A": "施工方的质量目标",
+        "B": "工程建设的安全管理目标",
+        "C": "项目的总投资目标",
+        "D": "工程总承包方的成本目标",
+        "E": "工程总承包方的进度目标"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q078",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "8"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "10",
+      "type": "multi",
+      "stem": "以下关于线性组织结构模式的描述中，正确的有（ ）",
+      "options": {
+        "A": "指令路径较短",
+        "B": "指令是惟一的",
+        "C": "不能跨部门下达指令",
+        "D": "只适用于大型工程项",
+        "E": "允许越级指挥"
+      },
+      "answer": [
+        "B",
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q079",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "10"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "11",
+      "type": "multi",
+      "stem": "下列关于项目管理组织结构模式的表述中，正确的有（ ）",
+      "options": {
+        "A": "职能组织结构中每一个工作部门只有一个指令源",
+        "B": "矩阵组织结构中有横向和纵向两个指令源",
+        "C": "大型线性组织系统中的指令路径太长",
+        "D": "线性组织结构中可以跨部门下达指令",
+        "E": "职能组织结构适用于大型组织系统"
+      },
+      "answer": [
+        "B",
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": true,
+      "flagReason": [
+        "不同文件答案不一致：主用《组织与管理》答案 BC；《综合练习》第12题为 B。未擅改，请对照教材。"
+      ],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "12",
+          "answer": [
+            "B"
+          ]
+        }
+      ],
+      "id": "q080",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "11"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "12"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "12",
+      "type": "multi",
+      "stem": "下列关于项目管理组织结构模式的说法中，正确的有（ ）。",
+      "options": {
+        "A": "职能组织结构中每一个工作部门只有一个指令源",
+        "B": "矩阵组织结构中有两个指令源",
+        "C": "大型线性组织系统中的指令路径太长",
+        "D": "线性组织结构中可以跨越管理层级下达指令",
+        "E": "矩阵组织结构适用于大型组织系统"
+      },
+      "answer": [
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": true,
+      "flagReason": [
+        "不同文件答案不一致：主用《组织与管理》答案 BCE；《综合练习》第13题为 B。未擅改，请对照教材。"
+      ],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "13",
+          "answer": [
+            "B"
+          ]
+        }
+      ],
+      "id": "q081",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "12"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "13"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "17",
+      "type": "multi",
+      "stem": "可以承担建设工程项目总承包任务的组织有（ ）。",
+      "options": {
+        "A": "为业主提供服务的一个工程咨询单位与一个施工单位组成的联合体",
+        "B": "实施监理的一个工程监理单位与一个施工单位组成的联合体",
+        "C": "一个设计单位与一个施工单位组成的合作体",
+        "D": "一个设计单位与多个施工单位组成的联合体",
+        "E": "一个设计单位"
+      },
+      "answer": [
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q082",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "17"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "18",
+      "type": "multi",
+      "stem": "建设工程项目总承包方式的核心是（ ）。",
+      "options": {
+        "A": "实行总价包干",
+        "B": "业主可得到“交钥匙工程”",
+        "C": "实现设计单位和施工单位的相互融合",
+        "D": "实现设计与施工过程的组织集成",
+        "E": "为项目建设增值"
+      },
+      "answer": [
+        "D",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q083",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "18"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "20",
+      "type": "multi",
+      "stem": "与施工总承包模式相比，施工总承包管理模式的特点有（ ）等。",
+      "options": {
+        "A": "可以边设计边施工",
+        "B": "施工总承包管理合同实行总造价包干，有利于降低工程造价",
+        "C": "分包单位的选择和分包合同的签订，都要经过总承包管理单位的认可",
+        "D": "分包合同价对业主透明",
+        "E": "分包单位的工程款可以由业主直接支付"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q084",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "20"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "22",
+      "type": "multi",
+      "stem": "关于建设项目工程总承包的说法，正确的有（ ）。",
+      "options": {
+        "A": "工程总承包企业应向项目业主负责",
+        "B": "总承包企业可依法将所承包工程中的部分工作发包给具有相应资质的分包企业",
+        "C": "总承包企业可按照合同约定对项目勘察、设计、采购、施工、试运转等实行全过程或若干阶段的承包",
+        "D": "工程分包企业应向总承包企业和业主负责",
+        "E": "建设项目工程总承包的主要意义在于总价包干和“交钥匙”"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q085",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "22"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "35",
+      "type": "multi",
+      "stem": "工项目经理的职责包括（ ）",
+      "options": {
+        "A": "确保项目建设资金的落实到位",
+        "B": "贯彻执行有关的法律法规",
+        "C": "确保工程质量",
+        "D": "预防重大工程质量安全事故的发生",
+        "E": "确保工程工期"
+      },
+      "answer": [
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [
+        "原文题干作「工项目经理」，应为「施工项目经理」。"
+      ],
+      "alsoIn": [],
+      "id": "q086",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "35"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "41",
+      "type": "multi",
+      "stem": "根据《建设工程项目管理规范》(GB/T50326-2006)，项目经理的职责有（ ）。",
+      "options": {
+        "A": "对资源进行动态管理",
+        "B": "建立各种专业管理体系，并组织实施",
+        "C": "收集工程资料，准备结算资料，参与工程竣工验收",
+        "D": "进行整个项目的利益分配",
+        "E": "协助组织进行项目的检查、鉴定和评奖申报工作"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q087",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "41"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "49ad186a",
+      "sourceName": "组织与管理",
+      "sourceNum": "42",
+      "type": "multi",
+      "stem": "根据《建设工程项目管理规范》，项目经理的权限包括（ ）。",
+      "options": {
+        "A": "签订承包合同",
+        "B": "自主选择分包单位",
+        "C": "参与选择物资供应单位",
+        "D": "主持项目经理部工作",
+        "E": "制定内部计酬办法"
+      },
+      "answer": [
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q088",
+      "sources": [
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "42"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "1",
+      "type": "single",
+      "stem": "施工成本分析是施工成本管理的主要任务之一，下列关于施工成本分析的表述中正确的是（ ）",
+      "options": {
+        "A": "施工成本分析的实质是在施工之前对成本进行估算",
+        "B": "施工成本分析是指科学地预测成本水平及其发展趋势",
+        "C": "施工成本分析是指预测成本控制的薄弱环节",
+        "D": "施工成本分析应贯穿于施工成本管理的全过程"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q089",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "1"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "2",
+      "type": "single",
+      "stem": "作为施工企业全面成本管理的重要环节，施工项目成本控制应贯穿于（ ）的全过程。",
+      "options": {
+        "A": "从项目策划开始到项目开始运营",
+        "B": "从项目设计开始到项目开始运营",
+        "C": "从项目投标开始到项目竣工验收",
+        "D": "从项目施工开始到项目竣工验收"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q090",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "2"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "4",
+      "type": "single",
+      "stem": "项目经理部对竣工工程成本核算的目的是（ ）。",
+      "options": {
+        "A": "考核项目管理绩效",
+        "B": "寻求进一步降低成本的途径",
+        "C": "考核企业经营效益",
+        "D": "分析成本偏差的原因"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q091",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "4"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "5",
+      "type": "single",
+      "stem": "施工成本分析是在（ ）的基础上，对成本的形成过程和影响因素进行分析。",
+      "options": {
+        "A": "施工成本计划",
+        "B": "施工成本预测",
+        "C": "施工成本核算",
+        "D": "施工成本考核"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q092",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "5"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "7",
+      "type": "single",
+      "stem": "项目施上准备阶段的成本计划是以项目实施方案为依据，采用（ ）编制而形成的实施性施工成本计划。",
+      "options": {
+        "A": "概算定额",
+        "B": "单位估价表",
+        "C": "预算定额",
+        "D": "施工定额"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [
+        "原文为「项目施上准备阶段」，应为「施工」之误。"
+      ],
+      "alsoIn": [],
+      "id": "q093",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "7"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "8",
+      "type": "single",
+      "stem": "施工成本计划是施工项目成本控制的一个重要环节。一般情况下，施工成本计划总额应控制在（ ）的范围内。",
+      "options": {
+        "A": "固定成本",
+        "B": "目标成本",
+        "C": "预算成本",
+        "D": "实际成本"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q094",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "8"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "9",
+      "type": "single",
+      "stem": "对大中型工程项目，按项目组成编制施工成本计划时，其总成本分解的顺序是（ ）。",
+      "options": {
+        "A": "单项工程成本→单位(子单位)工程成本→分部(子分部)工程成本→分项工程成本",
+        "B": "单位(子单位)→工程成本→单项工程成本→分部(子分部)工程成本→分项工程成本",
+        "C": "分项工程成本→分部(子分部)工程成本→单位(子单位)工程成本→单项工程成本",
+        "D": "分部(子分部)工程成本→分项工程成本→单项工程成本→单位(子单位)工程成本"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q095",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "9"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "11",
+      "type": "single",
+      "stem": "建筑施工企业编制实施性成本计划时，宜以（ ）为依据。",
+      "options": {
+        "A": "施工图预算成本",
+        "B": "工程概算成本",
+        "C": "施工预算成本",
+        "D": "施工结算成本"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q096",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "11"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "12",
+      "type": "single",
+      "stem": "施工企业在工程投标阶段编制的估算成本计划是一种（ ）成本计划。",
+      "options": {
+        "A": "指导性",
+        "B": "实施性",
+        "C": "作业性",
+        "D": "竞争性"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q097",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "12"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "13",
+      "type": "single",
+      "stem": "建设工程项目施工成本控制包括若干环节，其中最具实质性的是（ ）。",
+      "options": {
+        "A": "纠偏",
+        "B": "分析",
+        "C": "比较",
+        "D": "检查"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q098",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "13"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "14",
+      "type": "single",
+      "stem": "横道图进度计划的优点是（ ）",
+      "options": {
+        "A": "便于确定关键工作",
+        "B": "工作之间的逻辑关系表达清楚",
+        "C": "表达方式直观",
+        "D": "工作时差易于分析"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "17",
+          "answer": [
+            "C"
+          ]
+        }
+      ],
+      "id": "q099",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "14"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "17"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "15",
+      "type": "single",
+      "stem": "某工程10月份拟完工程计划施工成本50万元，已完工程计划施工成本45万元，已完工程实际施工成本48万元，该工程l0月底施工成本偏差和进度偏差分别是（ ）。",
+      "options": {
+        "A": "成本超支3万元，进度拖延5万元",
+        "B": "成本超支3万元，进度拖延3万元",
+        "C": "成本节约2万元，进度提前5万元",
+        "D": "成本节约2万元，进度提前3万元"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q100",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "15"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "16",
+      "type": "single",
+      "stem": "施工成本控制工作的一般步骤是（ ）。",
+      "options": {
+        "A": "检查→分析→比较→预测→纠偏",
+        "B": "比较→分析→预测→纠偏→检查",
+        "C": "预测→比较→分析→检查→纠偏",
+        "D": "预测→检查→分析→比较→纠偏"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q101",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "16"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "17",
+      "type": "single",
+      "stem": "某分项工程计划完成工程量3000m3，计划成本15元/m3，实际完成工程量2500m3，实际成本20元/m3。则该分项工程的施工进度偏差（ ）。",
+      "options": {
+        "A": "拖后7500元",
+        "B": "提前7500元",
+        "C": "拖后12500元",
+        "D": "提前12500元"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "15",
+          "answer": [
+            "A"
+          ]
+        }
+      ],
+      "id": "q102",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "17"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "15"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "18",
+      "type": "single",
+      "stem": "某工程主体结构混凝土工程量为3200m3，预算单价为550m3，计划4 个月内均衡完成。开工后，混凝土实际采购价格为560m3。施工至第二个月月底，实际累计完成混凝土工程量为1800m3，则此时的进度偏差为（ ）万元。",
+      "options": {
+        "A": "11.8",
+        "B": "11.2",
+        "C": "11.0",
+        "D": "–1.8"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "16",
+          "answer": [
+            "C"
+          ]
+        }
+      ],
+      "id": "q103",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "18"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "16"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "19",
+      "type": "single",
+      "stem": "施工成本控制的基本步骤为（ ）。",
+      "options": {
+        "A": "比较-纠偏-分析-预测-检查",
+        "B": "比较-分析-预测-纠偏-检查",
+        "C": "比较-预测-分析-检查-纠偏",
+        "D": "比较-检查-预测-纠偏-分析"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q104",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "19"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "20",
+      "type": "single",
+      "stem": "某施工企业进行土方开挖工程，按合同约定3月份的计划工作量为2400m3,计划单价是12元/立方米；到月底检查时，确认承包商完成的工程量为2000m3，实际单价为15元/立方米。则该工程的进度偏差（SV）和进度绩效指数(SPI)分别为（ ）。",
+      "options": {
+        "A": "0.6万元；0.80",
+        "B": "-0.6万元；0.83",
+        "C": "-0.48万元；0.83",
+        "D": "0.48万元；0.80"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q105",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "20"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "21",
+      "type": "single",
+      "stem": "在施工成本的各种核算方法中，业务核算比（ ）。",
+      "options": {
+        "A": "会计核算和统计核算的范围广",
+        "B": "会计核算的范围窄，比统计核算的范围广",
+        "C": "会计核算的范围广，比统计核算的范围窄",
+        "D": "会计核算和统计核算的范围窄"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q106",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "21"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "22",
+      "type": "single",
+      "stem": "业务核算是施工成本分析的依据之一，其目的是（ ）。",
+      "options": {
+        "A": "预测成本变化发展的趋势",
+        "B": "迅速取得资料，及时采取措施调整经济活动",
+        "C": "计算当前的实际成本水平",
+        "D": "记录企业的一切生产经营活动"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q107",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "22"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "24",
+      "type": "single",
+      "stem": "某工程商品混凝土的有关产量、单价、损耗率等数据如下表所示。如采用因素分析法进行施工成本分析，产量、单价、损耗率对成本的影响程度分别是（ ）。",
+      "options": {
+        "A": "产量增加使成本增加30 680元;单价提高使成本增加26 000元;损耗率下降使成本减少3245元",
+        "B": "产量增加使成本增加30 680元：单价提高使成本增加28 600元;损耗率下降使成本减少2700元",
+        "C": "产量增加使成本增加28 080元;单价提高使成本增加28 600元;损耗率下降使成本减少2700元",
+        "D": "产量增加使成本增加28 080元;单价提高使成本增加28 600元;损耗率下降使成本减少3245元"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": "<p>某工程商品混凝土的有关产量、单价、损耗率等数据如下表所示。如采用因素分析法进行施工成本分析，产量、单价、损耗率对成本的影响程度分别是（ ）。</p><div class=\"table-wrap\"><table class=\"q-table\"><thead><tr><th>项目</th><th>单位</th><th>目标</th><th>实际</th></tr></thead><tbody><tr><td>产量</td><td>m³</td><td>500</td><td>550</td></tr><tr><td>单价</td><td>元/m³</td><td>540</td><td>590</td></tr><tr><td>损耗率</td><td>%</td><td>4</td><td>3</td></tr></tbody></table></div>",
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q108",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "24"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "3",
+      "type": "multi",
+      "stem": "下列施工成本管理的措施中，属于经济措施的有（ ）。",
+      "options": {
+        "A": "明确成本管理人员的工作任务和责、权、利",
+        "B": "对不同的技术方案进行技术经济分析(技术措施)",
+        "C": "编制资金使用计划，确定施工成本管理目标",
+        "D": "通过偏差原因分析，预测未完工程施工成本",
+        "E": "防止分包商的索赔"
+      },
+      "answer": [
+        "C",
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "49ad186a",
+          "sourceName": "组织与管理",
+          "sourceNum": "30",
+          "answer": [
+            "C",
+            "D"
+          ]
+        }
+      ],
+      "id": "q109",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "3"
+        },
+        {
+          "id": "49ad186a",
+          "name": "组织与管理",
+          "num": "30"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "6",
+      "type": "multi",
+      "stem": "下列施工成本管理措施中，属于经济措施的有（ ）。",
+      "options": {
+        "A": "编制资金使用计划",
+        "B": "及时准确记录、收集、整理、核算实际发生的成本",
+        "C": "选用最合适的施工机械",
+        "D": "编制施工成本控制工作计划",
+        "E": "使用先进、搞笑的机械设备"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [
+        "原文选项为「搞笑的机械设备」，应为「高效」之误。"
+      ],
+      "alsoIn": [],
+      "id": "q110",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "6"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "10",
+      "type": "multi",
+      "stem": "施工项目的成本计划按其作用可分为（ ）。",
+      "options": {
+        "A": "单位工程成本计划",
+        "B": "分部分项工程成本计划",
+        "C": "竞争性成本计划",
+        "D": "指导性成本计划",
+        "E": "实施性成本计划"
+      },
+      "answer": [
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q111",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "10"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "a5133470",
+      "sourceName": "成本控制",
+      "sourceNum": "13",
+      "type": "multi",
+      "stem": "工程项目施工成本分析的基本方法有（ ）。",
+      "options": {
+        "A": "比较法",
+        "B": "因素分析法",
+        "C": "统计核算法",
+        "D": "差额计算法",
+        "E": "比率法"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [
+        "原文件题号为 13，但位于第 22 题之后，题号可能有误。"
+      ],
+      "alsoIn": [],
+      "id": "q112",
+      "sources": [
+        {
+          "id": "a5133470",
+          "name": "成本控制",
+          "num": "13"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "1",
+      "type": "single",
+      "stem": "建设工程项目的业主参与方都有进度控制的任务，各方（ ）。",
+      "options": {
+        "A": "控制的目标相同，但控制的时间范畴不同",
+        "B": "控制的目标不同，但控制的时间范畴相同",
+        "C": "控制的目标和时间范畴均相同",
+        "D": "控制的目标和时间范畴各不相同"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q113",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "1"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "4",
+      "type": "single",
+      "stem": "在进行施工进度控制时，必须树立和坚持的最基本的工程管理原则是（ ）。",
+      "options": {
+        "A": "在确保工程质量的前提下，控制工程的进度",
+        "B": "在确保投资的前提下，达到进度、成本的平衡",
+        "C": "在确保工程投资的前提下，控制工程的进度",
+        "D": "在满足各项目参与方利益最大化的前提下，控制工程的进度"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q114",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "4"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "6",
+      "type": "single",
+      "stem": "施工方应视项目特点和进度控制的需要，编制（ ）。",
+      "options": {
+        "A": "项目动用前准备工作计划",
+        "B": "施工进度计划",
+        "C": "设计进度计划",
+        "D": "主要设备采购工作计划"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q115",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "6"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "7",
+      "type": "single",
+      "stem": "大型建设工程项目总进度目标论证的核心工作是通过（ ）",
+      "options": {
+        "A": "编制总进度纲要，论证总进度目标实现的可能性",
+        "B": "分析工程发包组织方式，论证总进度目标分解的合理性",
+        "C": "分析施工技术方面的资料，论证总进度目标的控制措施",
+        "D": "分析施工组织资料，论证总进度目标实现的条件"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q116",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "7"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "8",
+      "type": "single",
+      "stem": "在进行建设工程项目总进度目标控制前，首先应（ ）。",
+      "options": {
+        "A": "制定项目进度控制的措施",
+        "B": "对项目实施进行总体部署",
+        "C": "分析和论证进度目标实现的可能性",
+        "D": "编制施工总进度规划"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q117",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "8"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "9",
+      "type": "single",
+      "stem": "对建设工程项目进度目标进行分析和论证，其目的是（ ）。",
+      "options": {
+        "A": "论证进度目标是否合理",
+        "B": "制定进度控制措施",
+        "C": "论证进度目标实现的经济性",
+        "D": "确定调整进度目标的方法"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q118",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "9"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "10",
+      "type": "single",
+      "stem": "根据JGJ/T121-99《工程网络计划技术规程》，在双代号时标网络计划中是（ ）",
+      "options": {
+        "A": "以波形线表示工作，以虚箭线表示虚工作，以实箭线表示工作的自由时差",
+        "B": "以波形线表示工作，以实箭线表示虚工作，以虚箭线表示工作的自由时差",
+        "C": "以实箭线表示工作，以波形线表示虚工作，以虚箭线表示工作的自由时差",
+        "D": "以实箭线表示工作，以虚箭线表示虚工作，以波形线表示工作的自由时差"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "20",
+          "answer": [
+            "D"
+          ]
+        }
+      ],
+      "id": "q119",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "10"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "20"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "11",
+      "type": "single",
+      "stem": "工程网络计划中的关键工作是指（ ）的工作。",
+      "options": {
+        "A": "自由时差最小",
+        "B": "总时差最小",
+        "C": "工作持续时间最长",
+        "D": "时距为零"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "21",
+          "answer": [
+            "B"
+          ]
+        }
+      ],
+      "id": "q120",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "11"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "21"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "12",
+      "type": "single",
+      "stem": "与工程网络计划方法相比，横道图进度计划方法的缺点是不能（ ）。",
+      "options": {
+        "A": "直观表示计划中工作的持续时间",
+        "B": "确定实施计划所需要的资源数量",
+        "C": "直观表示计划完成所需要的时间",
+        "D": "确定计划中的关键工作和时差"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "22",
+          "answer": [
+            "D"
+          ]
+        }
+      ],
+      "id": "q121",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "12"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "22"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "13",
+      "type": "single",
+      "stem": "在工程网络计划中，关键线路是指（ ）。",
+      "options": {
+        "A": "单代号网络计划中总的工作持续时间最长的线路",
+        "B": "双代号网络计划中由关键节点组成的线路",
+        "C": "单代号搭接网络计划中总的工作持续时间最长的线路",
+        "D": "双代号时标网络计划中无虚箭线的线路"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q122",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "13"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "15",
+      "type": "single",
+      "stem": "某双代号网络计划中(以天为时间单位)，工作K的最早开始时间为6，工作持续时间为4;工作M的最迟完成时间为22，工作持续时间为10;工作N的最迟完成时间为20，工作持续时间为5。己知工作K只有M、N两项紧后工作，工作K的总时差为（ ）天。",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q123",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "15"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "16",
+      "type": "single",
+      "stem": "已知工作A的紧后工作是B和C，工作B的最迟开始时间为14，最开始时间为10；工作C的最迟完成时间为16，最早完成时间为14；工作A的自由时差为5天，则工作A的总时差为（ ）天。",
+      "options": {
+        "A": "5",
+        "B": "7",
+        "C": "9",
+        "D": "11"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q124",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "16"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "17",
+      "type": "single",
+      "stem": "在工程网络计划中，关键工作是指（ ）的工作",
+      "options": {
+        "A": "最迟完成时间与最早完成时间的差值最小",
+        "B": "双代号时标网络计划中无波形线",
+        "C": "单代号搭结网络计划中时间间隔为零",
+        "D": "双代号网路计划中两端节点均为关键节点"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q125",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "17"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "18",
+      "type": "single",
+      "stem": "双代号时标网络计划的特点之一是（ ）。",
+      "options": {
+        "A": "可以在图上直接显示工作开始与结束时间和自由时差，但不能显示关键线路",
+        "B": "不能在图上直接显示工作开始与结束时间，但可以直接显示自由时差和关键线路",
+        "C": "可以在图上直接显示工作开始与结束时间.但不能显示自由时差和关键线路",
+        "D": "可以在图上直接显示工作开始与结束时间，自由时差和关键线路"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "23",
+          "answer": [
+            "D"
+          ]
+        }
+      ],
+      "id": "q126",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "18"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "23"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "21",
+      "type": "single",
+      "stem": "某工程网络计划中，工作M的总时差为5天，自由时差为3天。在计划执行情况的检查中，发现只有工作M的实际进度拖后了4天，则关于工作M实际进度的说法，正确的是（ ）。",
+      "options": {
+        "A": "使总工期拖后1天，使后续工作最早开始时间拖后1天",
+        "B": "不影响总工期，也不影响后续工作的正常进行",
+        "C": "使总工期拖后1天，但不影响后续工作的正常进行",
+        "D": "不影响总工期，但使后续工作最早开始时间拖后1天"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q127",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "21"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "22",
+      "type": "single",
+      "stem": "某工程网络计划中，工作F的最早开始时间为第11天，持续时间为5天，工作F有三项紧后工作，它们的最早开始时间分别为第20天、第22天和第23天，最迟开始时间分别为第21天、第24天和第27天，则工作F的总时差和自由时差分别为（ ）。",
+      "options": {
+        "A": "5；4",
+        "B": "11；7",
+        "C": "5；5",
+        "D": "4；4"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q128",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "22"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "23",
+      "type": "single",
+      "stem": "双代号时标网络计划中，波形线表示工作的（ ）",
+      "options": {
+        "A": "总时差",
+        "B": "相干时差",
+        "C": "工作时间",
+        "D": "自由时差"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q129",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "23"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "24",
+      "type": "single",
+      "stem": "当关键线路的实际速度比计划进度拖后时，应在尚未完成的关键工种中，选择（ ）的工作，压缩其作业持续时间。",
+      "options": {
+        "A": "资源强度小或费用低",
+        "B": "资源强度小且持续时间短",
+        "C": "资源强度大或持续时间短",
+        "D": "资源强度大且费用高"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q130",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "24"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "26",
+      "type": "single",
+      "stem": "在建设工程项目管理机构中，应有专门的工作部门和符合进度控制岗位资格的专人负责进度控制工作，这是进度控制中重要的（ ）",
+      "options": {
+        "A": "组织措施",
+        "B": "合同措施",
+        "C": "经济措施",
+        "D": "技术措施"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q131",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "26"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "27",
+      "type": "single",
+      "stem": "建设工程项目进度控制的技术措施是（ ）",
+      "options": {
+        "A": "选择工程承发包模式",
+        "B": "调整施工方法",
+        "C": "设立进度控制工作部门",
+        "D": "编制工程风险应急计划"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q132",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "27"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "28",
+      "type": "single",
+      "stem": "建设工程项目进度控制的经济措施包括（ ）。",
+      "options": {
+        "A": "优化项目设计方案",
+        "B": "分析和论证项目进度目标",
+        "C": "编制资源需求计划",
+        "D": "选择项目承发包模式"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q133",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "28"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "29",
+      "type": "single",
+      "stem": "下列各项措施中，（ ）是建设工程项目进度控制的技术措施。",
+      "options": {
+        "A": "确定各类进度计划的审批程序",
+        "B": "选择工程承发包模式",
+        "C": "优选项目设计、施工方案",
+        "D": "选择合理的合同结构"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q134",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "29"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "30",
+      "type": "single",
+      "stem": "建设工程项目进度控制措施中，采用信息技术辅助进度控制属于进度控制的（ ）措施。",
+      "options": {
+        "A": "经济",
+        "B": "技术",
+        "C": "组织",
+        "D": "管理"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q135",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "30"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "31",
+      "type": "single",
+      "stem": "为确保工程项目进度目标的实现，应编制与进度计划相适应的资源需求计划，若发现资源条件不具备，则应调整（ ）。",
+      "options": {
+        "A": "进度目标",
+        "B": "资源计划",
+        "C": "资金计划",
+        "D": "进度计划"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q136",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "31"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "32",
+      "type": "single",
+      "stem": "下列进度控制措施中，属于管理措施的是（ ）。",
+      "options": {
+        "A": "建立进度控制的会议制度",
+        "B": "分析影响项目工程进度的风险",
+        "C": "制定项目进度控制的工作流程",
+        "D": "选用有利的设计和施工技术"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q137",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "32"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "33",
+      "type": "single",
+      "stem": "下列为加快进度而采取的各项措施中，属于技术措施的是（ ）",
+      "options": {
+        "A": "编制进度控制工作流程",
+        "B": "实行班组内部承包制",
+        "C": "用大模板代替小钢模",
+        "D": "重视计算机软件的应用"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q138",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "33"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "2",
+      "type": "multi",
+      "stem": "建设工程项目进度控制的主要工作环节包括（ ）等。",
+      "options": {
+        "A": "进度目标的分析和论证",
+        "B": "进度控制工作职能分工",
+        "C": "定期跟踪进度计划的执行情况",
+        "D": "采取纠偏措施及调整进度计划",
+        "E": "进度控制工作流程的编制"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q139",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "2"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "3",
+      "type": "multi",
+      "stem": "在建设工程项目进度计划系统中，按计划的深度不同划分的进度计划包括（ ）",
+      "options": {
+        "A": "总进度规划",
+        "B": "设计透度计划",
+        "C": "项目子系统进度计划",
+        "D": "施工进度计划",
+        "E": "业主方项目实施进行计划"
+      },
+      "answer": [
+        "A",
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [
+        "原文选项有「设计透度计划」，应为「进度」之误。"
+      ],
+      "alsoIn": [],
+      "id": "q140",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "3"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "5",
+      "type": "multi",
+      "stem": "为了有效地控制工程项目的施工进度，施工方应根据工程项目的特点和施工进度控制的需要，编制（ ）。",
+      "options": {
+        "A": "项目动用前准备阶段的工作计划",
+        "B": "年度、季度、月度和旬施工计划",
+        "C": "采购计划、供货进度计划",
+        "D": "设计准备工作计划、设计进度计划",
+        "E": "控制性、指导性和实施性的施工进度计划"
+      },
+      "answer": [
+        "B",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q141",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "5"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "14",
+      "type": "multi",
+      "stem": "在工程网络计划中，关键工作是指（ ）的工作。",
+      "options": {
+        "A": "双代号网络计划中持续时间最长",
+        "B": "单代号网络计划中与紧后工作之间时间间隔为零",
+        "C": "最迟完成时间与最早完成时间的差值最小",
+        "D": "最迟开始时间与最早开始时间的差值最小",
+        "E": "双代号时标网络计划中无波形线"
+      },
+      "answer": [
+        "C",
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q142",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "14"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "19",
+      "type": "multi",
+      "stem": "当工程施工的实际进度与计划进度不符时，需要对网络计划做出调整，调整的内容有（ ）。",
+      "options": {
+        "A": "调整关键线路的长度",
+        "B": "调整非关键工作时差",
+        "C": "调整组织结构",
+        "D": "增减工作项目",
+        "E": "调整资源的投入"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q143",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "19"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "20",
+      "type": "multi",
+      "stem": "在工程网络计划中，当计划工期等于计算工期时，关键工作的判定（ ）。",
+      "options": {
+        "A": "该工作的总时差为零",
+        "B": "该工作与其紧后工作之间的时间间隔为零",
+        "C": "该工作的最早开始时间与最迟开始时间相等",
+        "D": "该工作的自由时差最小",
+        "E": "该工作的持续时间最长"
+      },
+      "answer": [
+        "A",
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q144",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "20"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "25",
+      "type": "multi",
+      "stem": "关于关键线路和关键工作的说法，正确的有（ ）。",
+      "options": {
+        "A": "关键线路上相邻工作的时间间隔为零",
+        "B": "关键线路上各工作持续时间之和最长",
+        "C": "关键线路可能有多条",
+        "D": "关键工作的总时差一定为零",
+        "E": "关键工作的最早开始时间等于最迟开始时间"
+      },
+      "answer": [
+        "B",
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [
+        "原文件本题与上一题均编号为 25。"
+      ],
+      "alsoIn": [],
+      "id": "q145",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "25"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "25",
+      "type": "multi",
+      "stem": "当计算工期超过计划工期时，可压缩关键工作的持续时间以满足要求。在确定缩短持续时间的关键工作时，宜选择（ ）。",
+      "options": {
+        "A": "缩短持续时间而不影响质量和安全的工作",
+        "B": "有多项紧前工作的工作",
+        "C": "有充足备用资源的工作",
+        "D": "缩短持续时间所增加的费用相对较少的工作",
+        "E": "单位时间消耗资源量大的工作"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q146",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "25"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "c473ba3d",
+      "sourceName": "进度控制",
+      "sourceNum": "34",
+      "type": "multi",
+      "stem": "下列建设工程项目进度控制措施中，属于经济措施的有（ ）。",
+      "options": {
+        "A": "编制资源需求计划",
+        "B": "明确资金供应条件",
+        "C": "落实经济激励措施",
+        "D": "审核设计预算",
+        "E": "应用价值工程方法"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q147",
+      "sources": [
+        {
+          "id": "c473ba3d",
+          "name": "进度控制",
+          "num": "34"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "一个建设项目可以由（ ）等构成不同深度的进度计划系统。",
+      "options": {
+        "A": "项目动用准备工作进度计划",
+        "B": "项目子系统进度计划",
+        "C": "年度计划",
+        "D": "业主方进度计划"
+      },
+      "answer": [],
+      "explanation": null,
+      "notes": [],
+      "flagged": true,
+      "flagReason": [
+        "原文件未给出有效答案"
+      ],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q148",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": true
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "下列建设工程项目总进度目标论证的工作中，属于项目结构分析的是（ ）。",
+      "options": {
+        "A": "将项目进行逐层分解",
+        "B": "了解和调查项目的总体部署",
+        "C": "对每一个工作项进行编码",
+        "D": "调查项目实施的主客观条件"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q149",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "关于双代号时标网络计划的说法，正确的是（ ）。",
+      "options": {
+        "A": "能在图上直接显示各项工作的最迟开始与完成时间",
+        "B": "工作间的逻辑关系可以设法表达，但不易表达清楚",
+        "C": "没有虚箭线，绘图比较简单",
+        "D": "工作的自由时差可以通过比较与其紧后工作间隔时间（取最小值）"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q150",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "双代号网络计划中，某工作最早从第3天开始，工作持续时间2天，有且仅有2个紧后工作，紧后工作最早开始时间分别是第5天和第6天，对应总时差是4天和2天。该工作的总时差和自由时差分别是（ ）。",
+      "options": {
+        "A": "3天，0天",
+        "B": "0天，0天",
+        "C": "4天，1天",
+        "D": "2天，2天"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q151",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "在工程施工实践中，控制工程进度的前提是要确保（ ）。",
+      "options": {
+        "A": "工程质量",
+        "B": "投资规模",
+        "C": "设计标准",
+        "D": "经济效益"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q152",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "在工程网络计划的执行过程中,发现某工作的实际进度比其计划进度拖后5天,影响总工期2天,则该工作原来的总时差为（ ）。",
+      "options": {
+        "A": "2天",
+        "B": "3天",
+        "C": "5天",
+        "D": "7天"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "19",
+          "answer": [
+            "B"
+          ]
+        }
+      ],
+      "id": "q153",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "19"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "在工程进度控制的实施过程中，对缩短总工期可采用的技术措施为（ ）。",
+      "options": {
+        "A": "改善劳动条件",
+        "B": "改善外部配合条件",
+        "C": "采用先进的施工方法",
+        "D": "增加施工时间"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "25",
+          "answer": [
+            "C"
+          ]
+        }
+      ],
+      "id": "q154",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "25"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "在网络计划中，总时差就是可以利用的机动时间，前提是不影响（ ）。",
+      "options": {
+        "A": "后续工作的最早开始时间",
+        "B": "紧后工作的最早开始时间",
+        "C": "紧后工作的最迟开始时间",
+        "D": "紧后工作的最早完成时间"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "24",
+          "answer": [
+            "C"
+          ]
+        }
+      ],
+      "id": "q155",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "24"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "大型建设工程项目总进度目标论证的核心工作是（ ）。",
+      "options": {
+        "A": "运用项目分解结构方法划分结构层和计划层",
+        "B": "编制项目的工作编码标识不同计划对象",
+        "C": "通过编制总进度纲要论证总进度目标实现的可能性",
+        "D": "协调各层进度计划的关系确定里程碑"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q156",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "已知某工程双代号网络计划的计划工期等于计算工期,且工作M的开始节点和完成节点均为关键节点,下列关于工作M说法正确的是（ ）。",
+      "options": {
+        "A": "为关键工作",
+        "B": "总时差等于自由时差",
+        "C": "自由时差为零",
+        "D": "总时差大于自由时差"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "18",
+          "answer": [
+            "B"
+          ]
+        }
+      ],
+      "id": "q157",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "18"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "某单代号网络计划如下图，工作A、D之间的时间间隔是（ ）天。",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": true,
+      "flagReason": [
+        "题干提及图或表，但原文件中没有对应图片/表格"
+      ],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [
+        "原文件缺图（或缺表），本题仍保留源文件答案，复习时请结合解析。"
+      ],
+      "alsoIn": [],
+      "id": "q158",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "某双代号时标网络计划如下图（时间单位：天），工作G 的最迟开始时间是第（ ）天。",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": true,
+      "flagReason": [
+        "题干提及图或表，但原文件中没有对应图片/表格"
+      ],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [
+        "原文件缺图（或缺表），本题仍保留源文件答案，复习时请结合解析。"
+      ],
+      "alsoIn": [],
+      "id": "q159",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "某双代号网络计划中。工作M的最早开始时间和最迟开始时间分别为第12天和第15天，其持续时间为5天。工作M有3项紧后工作，它们的最早开始时间分别为第21天、第24天和第28天，则工作M的自由时差为（ ）天。",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q160",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "某双代号网络计划中，假设计划工期等于计算工期，且工作M的开始节点和完成节点均为关键节点。关于工作M的说法，正确的是（ ）。",
+      "options": {
+        "A": "工作M是关键工作",
+        "B": "工作M的自由时差为零",
+        "C": "工作M的总时差等于自由时差",
+        "D": "工作M的总时差大于自由时差"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q161",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "某双代号网络计划中，工作M的自由时差3天，总时差5天。在进度计划实施检查中发现工作M实际进度落后，且影响总工期2天。在其他工作均正常的前提下，工作M的实际进度落后（ ）天。",
+      "options": {
+        "A": "7",
+        "B": "5",
+        "C": "6",
+        "D": "8"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q162",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "某工作有三项紧后工作，持续时间分别为4天、5天、6天，对应的最迟完成时间分别为第18天、第16天、第14天，则该工作的最迟完成时间是第（ ）天。",
+      "options": {
+        "A": "14",
+        "B": "12",
+        "C": "8",
+        "D": "6"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q163",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "某工作有且仅有两个紧后工作C、D，其中C工作最早开始时间为10（计算坐标系，下同），最迟完成时间为28，持续时间为15天；D工作最早完成时间为18，最迟完成时间为20，持续时间为6天；该工作与C工作间的时间间隔为2天，与D工作间的时间间隔为4天，则该工作的总时差为（ ）天。",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q164",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "某工程双代号网络计划如下图所示,其关键线路有（ ）条。",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": "关键线路有:ACFIL ACGJM BDGJM三条。",
+      "notes": [],
+      "flagged": true,
+      "flagReason": [
+        "题干提及图或表，但原文件中没有对应图片/表格"
+      ],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [
+        "原文件缺图（或缺表），本题仍保留源文件答案，复习时请结合解析。"
+      ],
+      "alsoIn": [],
+      "id": "q165",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "根据下表逻辑关系绘制的双代号网络图如图所示，图中存在的作图错误是（ ）。",
+      "options": {
+        "A": "节点编号不对",
+        "B": "逻辑关系不对",
+        "C": "有多个终点节点",
+        "D": "有多个起点节点"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": true,
+      "flagReason": [
+        "题干提及图或表，但原文件中没有对应图片/表格"
+      ],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [
+        "原文件缺图（或缺表），本题仍保留源文件答案，复习时请结合解析。"
+      ],
+      "alsoIn": [],
+      "id": "q166",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "设计方进度控制的任务是依据（ ）对设计工作进度的要求控制设计工作进度。",
+      "options": {
+        "A": "项目可行性研究报告",
+        "B": "设计标准和规范",
+        "C": "设计任务委托合同",
+        "D": "设计总进度纲要"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q167",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "single",
+      "stem": "通常情况下,一个建设项目进度计划系统是（ ）形成的。",
+      "options": {
+        "A": "一次",
+        "B": "反复",
+        "C": "逐步",
+        "D": "最后"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q168",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "20",
+      "type": "single",
+      "stem": "在进度控制中，缺乏动态控制观念的表现是（ ）。",
+      "options": {
+        "A": "同一项目不同进度计划之间的关联性不够",
+        "B": "不重视进度计划的比选",
+        "C": "不重视进度计划的调整",
+        "D": "不注意分析影响进度的风险"
+      },
+      "answer": [],
+      "explanation": null,
+      "notes": [],
+      "flagged": true,
+      "flagReason": [
+        "原文件未给出有效答案"
+      ],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q169",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": "20"
+        }
+      ],
+      "noAnswer": true
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "multi",
+      "stem": "下列进度控制措施中，属于经济措施的有（ ）。",
+      "options": {
+        "A": "编制进度控制工作流程",
+        "B": "选用恰当的承发包形式",
+        "C": "按时支付工程款项",
+        "D": "设立提前完成奖",
+        "E": "拖延完工予以处罚"
+      },
+      "answer": [
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "1e886515",
+          "sourceName": "进度/双代号时差",
+          "sourceNum": "",
+          "answer": [
+            "C",
+            "D",
+            "E"
+          ]
+        }
+      ],
+      "id": "q170",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        },
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "multi",
+      "stem": "建设工程项目总进度纲要的主要内容包括（ ）。",
+      "options": {
+        "A": "项目实施的总体部署",
+        "B": "总进度规划",
+        "C": "项目结构分析",
+        "D": "确定里程碑事件的计划进度目标",
+        "E": "总进度目标实现的条件"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "1e886515",
+          "sourceName": "进度/双代号时差",
+          "sourceNum": "",
+          "answer": [
+            "A",
+            "B",
+            "D",
+            "E"
+          ]
+        }
+      ],
+      "id": "q171",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        },
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "multi",
+      "stem": "某工程网络计划中,工作N的自由时差为5天,计划执行过程中检查发现，工作N的工作时间延后了3天,其他工作均正常,此时（ ）。",
+      "options": {
+        "A": "工作N的总时差不变,自由时差减少3天",
+        "B": "总工期不会延长",
+        "C": "工作N的总时差减少3天",
+        "D": "工作N的最早完成时间推迟3天",
+        "E": "工作N将会影响紧后工作"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "1e886515",
+          "sourceName": "进度/双代号时差",
+          "sourceNum": "",
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "sourceId": "1e886515",
+          "sourceName": "进度/双代号时差",
+          "sourceNum": "",
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "sourceId": "1e886515",
+          "sourceName": "进度/双代号时差",
+          "sourceNum": "31",
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "sourceId": "1e886515",
+          "sourceName": "进度/双代号时差",
+          "sourceNum": "32",
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ],
+      "id": "q172",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        },
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        },
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        },
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": "31"
+        },
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": "32"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "1e886515",
+      "sourceName": "进度/双代号时差",
+      "sourceNum": "",
+      "type": "multi",
+      "stem": "根据项目进度控制不同的需要和用途,业主方和项目参与方可以按（ ）构建多个不同的建设工程项目进度计划系统。",
+      "options": {
+        "A": "不同计划深度",
+        "B": "不同项目参与方",
+        "C": "不同计划功能",
+        "D": "不同计划方法",
+        "E": "不同计划周期"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q173",
+      "sources": [
+        {
+          "id": "1e886515",
+          "name": "进度/双代号时差",
+          "num": ""
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "36220402",
+      "sourceName": "安全管理",
+      "sourceNum": "1",
+      "type": "single",
+      "stem": "职业伤害事故按其后果严重程度分类，属于重大伤亡事故的是在一次事故中死亡（ ）的事故",
+      "options": {
+        "A": "1人及以上",
+        "B": "3人及以上",
+        "C": "3至5人",
+        "D": "10人及以上"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q174",
+      "sources": [
+        {
+          "id": "36220402",
+          "name": "安全管理",
+          "num": "1"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "36220402",
+      "sourceName": "安全管理",
+      "sourceNum": "2",
+      "type": "single",
+      "stem": "对职业伤害事故，按照其后果的严重程度分类，特大伤亡事故是指一次死亡（ ）人及其以上的事故。",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "10",
+        "D": "15"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "35",
+          "answer": [
+            "C"
+          ]
+        }
+      ],
+      "id": "q175",
+      "sources": [
+        {
+          "id": "36220402",
+          "name": "安全管理",
+          "num": "2"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "35"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "36220402",
+      "sourceName": "安全管理",
+      "sourceNum": "4",
+      "type": "single",
+      "stem": "建设工程安全事故处理过程中，事故调查组提出的事故处理意见和防范措施建议应由（ ）负责处理和落实。",
+      "options": {
+        "A": "项目所在地安全生产行政主管部门",
+        "B": "事故调查组",
+        "C": "发生事故的企业及其主管部门",
+        "D": "项目所在地建设行政主管部门"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q176",
+      "sources": [
+        {
+          "id": "36220402",
+          "name": "安全管理",
+          "num": "4"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "36220402",
+      "sourceName": "安全管理",
+      "sourceNum": "5",
+      "type": "single",
+      "stem": "在人口稠密地区进行强噪声作业时，一般停止作业的时间为（ ）",
+      "options": {
+        "A": "晚8：00至次日早8：00",
+        "B": "晚9：00至次日早7：00",
+        "C": "晚10：00至次日早7：00",
+        "D": "晚10：00至次日早6：00"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q177",
+      "sources": [
+        {
+          "id": "36220402",
+          "name": "安全管理",
+          "num": "5"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "36220402",
+      "sourceName": "安全管理",
+      "sourceNum": "6",
+      "type": "single",
+      "stem": "《建设工程安全生产管理条例》规定，施工单位（ ）依法对本单位的安全生产工作全面负责。",
+      "options": {
+        "A": "主要负责人",
+        "B": "董事长",
+        "C": "分管安全生产的负责人"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [
+        "原文件仅列出 A、B、C 三个选项"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "36",
+          "answer": [
+            "A"
+          ]
+        }
+      ],
+      "id": "q178",
+      "sources": [
+        {
+          "id": "36220402",
+          "name": "安全管理",
+          "num": "6"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "36"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "36220402",
+      "sourceName": "安全管理",
+      "sourceNum": "7",
+      "type": "single",
+      "stem": "（ ）对建设工程项目的安全施工负责。",
+      "options": {
+        "A": "专职安全管理人员",
+        "B": "工程项目技术负责人",
+        "C": "项目负责人",
+        "D": "施工单位负责人"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "37",
+          "answer": [
+            "C"
+          ]
+        }
+      ],
+      "id": "q179",
+      "sources": [
+        {
+          "id": "36220402",
+          "name": "安全管理",
+          "num": "7"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "37"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "36220402",
+      "sourceName": "安全管理",
+      "sourceNum": "8",
+      "type": "single",
+      "stem": "《建设工程安全生产管理条例》规定，施工单位的项目负责人应根据工程的特点组织制定安全施工措施，消除安全事故隐患，（ ）报告生产安全事故。",
+      "options": {
+        "A": "及时、如实",
+        "B": "调查清楚后",
+        "C": "准时、真实",
+        "D": "及时、全面"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "38",
+          "answer": [
+            "A"
+          ]
+        }
+      ],
+      "id": "q180",
+      "sources": [
+        {
+          "id": "36220402",
+          "name": "安全管理",
+          "num": "8"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "38"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "36220402",
+      "sourceName": "安全管理",
+      "sourceNum": "9",
+      "type": "single",
+      "stem": "根据建设部的有关规定，施工单位（ ）的工人，必须接受三级安全培训教育，经考核合格后，方能上岗。",
+      "options": {
+        "A": "转岗",
+        "B": "新入场",
+        "C": "变换工种",
+        "D": "从事特种作业"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "39",
+          "answer": [
+            "B"
+          ]
+        }
+      ],
+      "id": "q181",
+      "sources": [
+        {
+          "id": "36220402",
+          "name": "安全管理",
+          "num": "9"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "39"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "36220402",
+      "sourceName": "安全管理",
+      "sourceNum": "10",
+      "type": "single",
+      "stem": "三级安全教育是指哪三级？（ ）",
+      "options": {
+        "A": "企业法定代表人、项目负责人、班组长",
+        "B": "公司、项目、班组",
+        "C": "总包单位、分包单位、工程项目",
+        "D": "分包单位、工程项目、班组"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [
+        {
+          "sourceId": "6b9dffa6",
+          "sourceName": "综合练习",
+          "sourceNum": "40",
+          "answer": [
+            "B"
+          ]
+        }
+      ],
+      "id": "q182",
+      "sources": [
+        {
+          "id": "36220402",
+          "name": "安全管理",
+          "num": "10"
+        },
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "40"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "36220402",
+      "sourceName": "安全管理",
+      "sourceNum": "11",
+      "type": "single",
+      "stem": "按照《企业职工伤亡事故调查分析规则》（GB6442－86）的规定，事故的直接原因是指机械、物质或环境的不安全状态和（ ）。",
+      "options": {
+        "A": "没有安全操作规程或不健全",
+        "B": "人的不安全行为",
+        "C": "劳动组织不合理",
+        "D": "对现场工作缺乏检查或指导错误"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q183",
+      "sources": [
+        {
+          "id": "36220402",
+          "name": "安全管理",
+          "num": "11"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "36220402",
+      "sourceName": "安全管理",
+      "sourceNum": "12",
+      "type": "single",
+      "stem": "下列关于施工场地划分的叙述，不正确的是（ ）。",
+      "options": {
+        "A": "施工现场的办公区、生活区应当与作业区分开设置。",
+        "B": "办公生活区应当设置于在建建筑物坠落半径之外，否则，应当采取相应措施。",
+        "C": "生活区与作业区之间进行明显的划分隔离，是为了美化场地。",
+        "D": "功能区的规划设置时还应考虑交通、水电、消防和卫生、环保等因素。"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [
+        "原文件 B 选项缺少题号，已按行序补全"
+      ],
+      "alsoIn": [],
+      "id": "q184",
+      "sources": [
+        {
+          "id": "36220402",
+          "name": "安全管理",
+          "num": "12"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "36220402",
+      "sourceName": "安全管理",
+      "sourceNum": "13",
+      "type": "single",
+      "stem": "施工现场的场地可以采用哪种方式适当硬化？（ ）",
+      "options": {
+        "A": "必须做混凝土地面",
+        "B": "有条件的做混凝土地面，无条件的可以采用石屑、焦渣、砂头等方式硬化",
+        "C": "不得采用石屑、焦渣、砂头等方式硬化",
+        "D": "素土即可"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q185",
+      "sources": [
+        {
+          "id": "36220402",
+          "name": "安全管理",
+          "num": "13"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "36220402",
+      "sourceName": "安全管理",
+      "sourceNum": "14",
+      "type": "single",
+      "stem": "下列关于施工现场的叙述，不正确的是（ ）",
+      "options": {
+        "A": "施工现场应具有良好的排水系统，废水不得直接排入市政污水管网和河流。",
+        "B": "现场存放的油料、化学溶剂等应设有专门的库房，地面应进行防渗漏处理。",
+        "C": "为了美化环境和防止扬尘，暖季应适当绿化。",
+        "D": "地面应保持干燥清洁。"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": true,
+      "flagReason": [
+        "原文件部分选项无字母编号，已按出现顺序标为 A–D"
+      ],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q186",
+      "sources": [
+        {
+          "id": "36220402",
+          "name": "安全管理",
+          "num": "14"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "36220402",
+      "sourceName": "安全管理",
+      "sourceNum": "15",
+      "type": "single",
+      "stem": "下列关于建筑施工现场办公、生活等临时设施的选址的叙述，哪项是不正确的？（ ）",
+      "options": {
+        "A": "不能满足安全距离要求的，任何情况下都不能设置。",
+        "B": "应考虑与作业区相隔离，周边环境必须具有安全性，如不得设置在高压线下。",
+        "C": "不得设置在沟边、崖边、河流边、强风口处、高墙下。",
+        "D": "不得设置在滑坡、泥石流等灾害地质带上和山洪可能冲击到的区域。"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": true,
+      "flagReason": [
+        "原文件部分选项无字母编号，已按出现顺序标为 A–D"
+      ],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q187",
+      "sources": [
+        {
+          "id": "36220402",
+          "name": "安全管理",
+          "num": "15"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "36220402",
+      "sourceName": "安全管理",
+      "sourceNum": "3",
+      "type": "multi",
+      "stem": "安全事故调查组的职责包括（ ）等。",
+      "options": {
+        "A": "查明事故造成的经济损失",
+        "B": "确定事故责任者",
+        "C": "对事故责任者进行处罚",
+        "D": "提出事故防范措施建议",
+        "E": "向安全生产行政主管部门报送安全事故统计报表"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q188",
+      "sources": [
+        {
+          "id": "36220402",
+          "name": "安全管理",
+          "num": "3"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "6b9dffa6",
+      "sourceName": "综合练习",
+      "sourceNum": "1",
+      "type": "single",
+      "stem": "在以下特征中，不属于建设项目基本特征的是（ ）",
+      "options": {
+        "A": "单件性",
+        "B": "具有一定的约束条件",
+        "C": "重复性",
+        "D": "具有生命周期"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q189",
+      "sources": [
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "1"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "6b9dffa6",
+      "sourceName": "综合练习",
+      "sourceNum": "2",
+      "type": "single",
+      "stem": "具备独立施工条件并能形成独立使用功能的建筑物及构筑物的是（ ）",
+      "options": {
+        "A": "单项工程",
+        "B": "单位工程",
+        "C": "分部工程",
+        "D": "分项工程"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": true,
+      "flagReason": [
+        "源文件标注答案为 A（单项工程），但教材通行定义「具备独立施工条件并能形成独立使用功能的建筑物及构筑物」对应单位工程（B）。未改答案，请对照教材。"
+      ],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q190",
+      "sources": [
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "2"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "6b9dffa6",
+      "sourceName": "综合练习",
+      "sourceNum": "3",
+      "type": "single",
+      "stem": "具有独立的设计文件， 竣工后可独立发挥生产能力或使用效益的基本建设项目称为（ ）。",
+      "options": {
+        "A": "建设项目",
+        "B": "单项工程",
+        "C": "单位工程",
+        "D": "分部分项工程"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q191",
+      "sources": [
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "3"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "6b9dffa6",
+      "sourceName": "综合练习",
+      "sourceNum": "4",
+      "type": "single",
+      "stem": "建设项目是指按照同一个总体设计，在一个或两个以上工地上进行建造的单项工程之和。以下属于建设项目的是（ ）",
+      "options": {
+        "A": "一所学校",
+        "B": "一栋教学楼",
+        "C": "土建工程",
+        "D": "混凝土及钢筋混凝土工程"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q192",
+      "sources": [
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "4"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "6b9dffa6",
+      "sourceName": "综合练习",
+      "sourceNum": "5",
+      "type": "single",
+      "stem": "组成分部工程的元素是（ ）",
+      "options": {
+        "A": "单项工程",
+        "B": "建设项目",
+        "C": "单位工程",
+        "D": "分项工程"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q193",
+      "sources": [
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "5"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "6b9dffa6",
+      "sourceName": "综合练习",
+      "sourceNum": "6",
+      "type": "single",
+      "stem": "根据建设项目的划分，某工程的基础工程属于（ ）",
+      "options": {
+        "A": "单位工程",
+        "B": "单项工程",
+        "C": "分部工程",
+        "D": "分项工程"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q194",
+      "sources": [
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "6"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "6b9dffa6",
+      "sourceName": "综合练习",
+      "sourceNum": "7",
+      "type": "single",
+      "stem": "某学院8#教学楼工程属于一个（ ）",
+      "options": {
+        "A": "单位工程",
+        "B": "单项工程",
+        "C": "分部工程",
+        "D": "分项工程"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q195",
+      "sources": [
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "7"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "6b9dffa6",
+      "sourceName": "综合练习",
+      "sourceNum": "8",
+      "type": "single",
+      "stem": "下列属于分部工程的是（ ）",
+      "options": {
+        "A": "教学楼工程",
+        "B": "屋面工程",
+        "C": "砖基础",
+        "D": "住宅楼"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q196",
+      "sources": [
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "8"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "6b9dffa6",
+      "sourceName": "综合练习",
+      "sourceNum": "9",
+      "type": "single",
+      "stem": "建设项目按照组成内容不同进行分解，一个教学楼的土建工程属于一个（ ）",
+      "options": {
+        "A": "建设项目",
+        "B": "单项工程",
+        "C": "单位工程",
+        "D": "分项工程"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q197",
+      "sources": [
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "9"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "6b9dffa6",
+      "sourceName": "综合练习",
+      "sourceNum": "34",
+      "type": "single",
+      "stem": "某工程由于操作者不按照操作规程实施操作，导致质量问题频发，最终导致一栋宿舍楼施工至主体3层时阳台倒塌，死亡3人，直接经济损失100万元，则该起事故属于（ ）。",
+      "options": {
+        "A": "特别重大事故",
+        "B": "较大事故",
+        "C": "重大事故",
+        "D": "一般事故"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": null,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q198",
+      "sources": [
+        {
+          "id": "6b9dffa6",
+          "name": "综合练习",
+          "num": "34"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "535de96e",
+      "sourceName": "填空综合",
+      "sourceNum": "1",
+      "type": "fill",
+      "stem": "成本控制的依据包括 ____、____、____、____。",
+      "options": {},
+      "answer": [
+        "合同文件",
+        "成本计划",
+        "进度报告",
+        "工程变更与索赔资料"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": [
+        {
+          "canonical": "合同文件",
+          "accept": [
+            "合同文件",
+            "合同"
+          ]
+        },
+        {
+          "canonical": "成本计划",
+          "accept": [
+            "成本计划"
+          ]
+        },
+        {
+          "canonical": "进度报告",
+          "accept": [
+            "进度报告"
+          ]
+        },
+        {
+          "canonical": "工程变更与索赔资料",
+          "accept": [
+            "工程变更与索赔资料",
+            "工程变更和索赔资料",
+            "工程变更索赔资料",
+            "变更与索赔资料",
+            "工程变更与索赔"
+          ]
+        }
+      ],
+      "anyOrder": true,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q199",
+      "sources": [
+        {
+          "id": "535de96e",
+          "name": "填空综合",
+          "num": "1"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "535de96e",
+      "sourceName": "填空综合",
+      "sourceNum": "2",
+      "type": "fill",
+      "stem": "由不同功能的计划构成的业主方进度计划系统包括 ____、____、____。",
+      "options": {},
+      "answer": [
+        "控制性进度计划",
+        "指导性进度计划",
+        "实施性进度计划"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": [
+        {
+          "canonical": "控制性进度计划",
+          "accept": [
+            "控制性进度计划",
+            "控制性计划",
+            "控制性"
+          ]
+        },
+        {
+          "canonical": "指导性进度计划",
+          "accept": [
+            "指导性进度计划",
+            "指导性计划",
+            "指导性"
+          ]
+        },
+        {
+          "canonical": "实施性进度计划",
+          "accept": [
+            "实施性进度计划",
+            "实施性计划",
+            "实施性"
+          ]
+        }
+      ],
+      "anyOrder": true,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q200",
+      "sources": [
+        {
+          "id": "535de96e",
+          "name": "填空综合",
+          "num": "2"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "535de96e",
+      "sourceName": "填空综合",
+      "sourceNum": "3",
+      "type": "fill",
+      "stem": "双代号网络图由 ____、____、____ 三个基本要是组成。",
+      "options": {},
+      "answer": [
+        "工作",
+        "节点",
+        "线路"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": [
+        {
+          "canonical": "工作",
+          "accept": [
+            "工作"
+          ]
+        },
+        {
+          "canonical": "节点",
+          "accept": [
+            "节点"
+          ]
+        },
+        {
+          "canonical": "线路",
+          "accept": [
+            "线路"
+          ]
+        }
+      ],
+      "anyOrder": true,
+      "displayNotes": [
+        "原文「要是」应为「要素」。原文件此题未编号，已按顺序编为第 3 题。"
+      ],
+      "alsoIn": [],
+      "id": "q201",
+      "sources": [
+        {
+          "id": "535de96e",
+          "name": "填空综合",
+          "num": "3"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "535de96e",
+      "sourceName": "填空综合",
+      "sourceNum": "4",
+      "type": "fill",
+      "stem": "按照事故造成的人员伤亡和经济损失，安全事故可以分为 ____、____、____、____。",
+      "options": {},
+      "answer": [
+        "一般事故",
+        "较大事故",
+        "重大事故",
+        "特别重大事故"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": [
+        {
+          "canonical": "一般事故",
+          "accept": [
+            "一般事故",
+            "一般"
+          ]
+        },
+        {
+          "canonical": "较大事故",
+          "accept": [
+            "较大事故",
+            "较大"
+          ]
+        },
+        {
+          "canonical": "重大事故",
+          "accept": [
+            "重大事故",
+            "重大"
+          ]
+        },
+        {
+          "canonical": "特别重大事故",
+          "accept": [
+            "特别重大事故",
+            "特别重大",
+            "特大事故"
+          ]
+        }
+      ],
+      "anyOrder": true,
+      "displayNotes": [],
+      "alsoIn": [],
+      "id": "q202",
+      "sources": [
+        {
+          "id": "535de96e",
+          "name": "填空综合",
+          "num": "4"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "535de96e",
+      "sourceName": "填空综合",
+      "sourceNum": "5",
+      "type": "fill",
+      "stem": "施工项目验收按项目构成划分为四个验收层次，即 ____、____、____、____。",
+      "options": {},
+      "answer": [
+        "检验批",
+        "分项工程",
+        "分部工程",
+        "单位工程"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": [
+        {
+          "canonical": "检验批",
+          "accept": [
+            "检验批"
+          ]
+        },
+        {
+          "canonical": "分项工程",
+          "accept": [
+            "分项工程",
+            "分项"
+          ]
+        },
+        {
+          "canonical": "分部工程",
+          "accept": [
+            "分部工程",
+            "分部"
+          ]
+        },
+        {
+          "canonical": "单位工程",
+          "accept": [
+            "单位工程",
+            "单位"
+          ]
+        }
+      ],
+      "anyOrder": false,
+      "displayNotes": [
+        "四个验收层次一般按检验批→分项工程→分部工程→单位工程由小到大排列，本题按此顺序判定。"
+      ],
+      "alsoIn": [],
+      "id": "q203",
+      "sources": [
+        {
+          "id": "535de96e",
+          "name": "填空综合",
+          "num": "5"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "535de96e",
+      "sourceName": "填空综合",
+      "sourceNum": "6",
+      "type": "fill",
+      "stem": "涉及 ____、____、____ 的专项施工方案，施工单位还应组织专家论证。",
+      "options": {},
+      "answer": [
+        "深基坑",
+        "地下暗挖工程",
+        "高大模板工程"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": [
+        {
+          "canonical": "深基坑",
+          "accept": [
+            "深基坑",
+            "深基坑工程"
+          ]
+        },
+        {
+          "canonical": "地下暗挖工程",
+          "accept": [
+            "地下暗挖工程",
+            "地下暗挖",
+            "暗挖工程"
+          ]
+        },
+        {
+          "canonical": "高大模板工程",
+          "accept": [
+            "高大模板工程",
+            "高大模板",
+            "高大模"
+          ]
+        }
+      ],
+      "anyOrder": true,
+      "displayNotes": [
+        "原文件此题未编号，已按顺序编为第 6 题。"
+      ],
+      "alsoIn": [],
+      "id": "q204",
+      "sources": [
+        {
+          "id": "535de96e",
+          "name": "填空综合",
+          "num": "6"
+        }
+      ],
+      "noAnswer": false
+    },
+    {
+      "sourceId": "535de96e",
+      "sourceName": "填空综合",
+      "sourceNum": "7",
+      "type": "fill",
+      "stem": "建设工程项目合同包括 ____、____、____。",
+      "options": {},
+      "answer": [
+        "设计合同",
+        "勘察合同",
+        "施工合同"
+      ],
+      "explanation": null,
+      "notes": [],
+      "flagged": false,
+      "flagReason": [],
+      "image": null,
+      "stemHtml": null,
+      "blanks": [
+        {
+          "canonical": "设计合同",
+          "accept": [
+            "设计合同",
+            "设计"
+          ]
+        },
+        {
+          "canonical": "勘察合同",
+          "accept": [
+            "勘察合同",
+            "勘察",
+            "勘查合同",
+            "勘查"
+          ]
+        },
+        {
+          "canonical": "施工合同",
+          "accept": [
+            "施工合同",
+            "施工"
+          ]
+        }
+      ],
+      "anyOrder": true,
+      "displayNotes": [
+        "原文件此题未编号，已按顺序编为第 7 题。"
+      ],
+      "alsoIn": [],
+      "id": "q205",
+      "sources": [
+        {
+          "id": "535de96e",
+          "name": "填空综合",
+          "num": "7"
+        }
+      ],
+      "noAnswer": false
+    }
+  ]
+}
