@@ -17,8 +17,9 @@
     filterSource: null,
     filterType: null,
     order: [], // question ids
+    optionOrder: {}, // id -> original option letters in display order, stable for this sitting
     index: 0,
-    selected: [], // letters or fill strings
+    selected: [], // original letters, or fill strings
     submitted: false,
     lastResult: null, // {correct, noAnswer}
   };
@@ -219,6 +220,76 @@
     }
     return a;
   }
+  function optionKeys(q) {
+    return Object.keys((q && q.options) || {});
+  }
+  function validPerm(q, perm) {
+    var keys = optionKeys(q);
+    if (!perm || perm.length !== keys.length) return false;
+    var seen = {};
+    for (var i = 0; i < perm.length; i++) {
+      if (seen[perm[i]] || keys.indexOf(perm[i]) < 0) return false;
+      seen[perm[i]] = 1;
+    }
+    return true;
+  }
+  // Fresh starts shuffle choice options. A saved permutation is reused so
+  // previous/next and resume keep the same order. Fill-ins are skipped.
+  function buildOptionOrder(ids, reuse) {
+    var map = {};
+    for (var i = 0; i < ids.length; i++) {
+      var q = byId(ids[i]);
+      if (!q || q.type === "fill") continue;
+      var keys = optionKeys(q);
+      if (reuse && validPerm(q, reuse[q.id])) map[q.id] = reuse[q.id].slice();
+      else map[q.id] = keys.length > 1 ? shuffle(keys) : keys.slice();
+    }
+    return map;
+  }
+  function canonicalOptionOrder(ids) {
+    var map = {};
+    for (var i = 0; i < ids.length; i++) {
+      var q = byId(ids[i]);
+      if (!q || q.type === "fill") continue;
+      map[q.id] = optionKeys(q).slice();
+    }
+    return map;
+  }
+  function rowsFor(q) {
+    var originals = state.optionOrder && validPerm(q, state.optionOrder[q.id])
+      ? state.optionOrder[q.id]
+      : optionKeys(q);
+    var rows = [];
+    for (var i = 0; i < originals.length; i++) {
+      rows.push({
+        display: String.fromCharCode(65 + i),
+        original: originals[i],
+        text: q.options[originals[i]],
+      });
+    }
+    return rows;
+  }
+  function originalOf(q, displayLetter) {
+    var rows = rowsFor(q);
+    for (var i = 0; i < rows.length; i++) if (rows[i].display === displayLetter) return rows[i].original;
+    return null;
+  }
+  function displayOf(q, originalLetter) {
+    var rows = rowsFor(q);
+    for (var i = 0; i < rows.length; i++) if (rows[i].original === originalLetter) return rows[i].display;
+    return null;
+  }
+  function displayAnswerText(q) {
+    var ans = q.answer || [];
+    var letters = [];
+    for (var i = 0; i < ans.length; i++) {
+      var d = displayOf(q, ans[i]);
+      if (d) letters.push(d);
+    }
+    if (letters.length !== ans.length) return ans.join("");
+    letters.sort();
+    return letters.join("");
+  }
   function startQuiz(opts) {
     var ids = collectIds(opts);
     if (opts.random) ids = shuffle(ids);
@@ -231,6 +302,7 @@
     state.filterSource = opts.source || null;
     state.filterType = opts.type || null;
     state.order = ids;
+    state.optionOrder = buildOptionOrder(ids, null);
     state.index = 0;
     state.selected = [];
     state.submitted = false;
@@ -246,6 +318,7 @@
       filterType: state.filterType,
       order: state.order,
       index: state.index,
+      optionOrder: state.optionOrder || {},
     };
     saveStore();
   }
@@ -258,11 +331,16 @@
     state.filterType = s.filterType;
     state.order = s.order;
     state.index = Math.min(s.index || 0, s.order.length - 1);
+    // Sessions saved before option shuffle had a fixed A–E order. Keep that
+    // order for the rest of the sitting instead of reshuffling on resume.
+    if (s.optionOrder) state.optionOrder = buildOptionOrder(s.order, s.optionOrder);
+    else state.optionOrder = canonicalOptionOrder(s.order);
     state.selected = [];
     state.submitted = false;
     state.lastResult = null;
     // if this question was already answered in this sitting we still start fresh UI,
     // but user can re-answer. Fine.
+    persistSession();
     render();
     window.scrollTo(0, 0);
   }
@@ -273,16 +351,18 @@
   }
   function toggleSelect(letter) {
     var q = currentQ();
-    if (!q || state.submitted) return;
+    if (!q || state.submitted || q.type === "fill") return;
+    var orig = originalOf(q, letter);
+    if (!orig) return;
     if (q.type === "single") {
-      state.selected = [letter];
+      state.selected = [orig];
       render();
       if (state.autoCheck) submit();
       return;
     }
-    var i = state.selected.indexOf(letter);
+    var i = state.selected.indexOf(orig);
     if (i >= 0) state.selected.splice(i, 1);
-    else state.selected.push(letter);
+    else state.selected.push(orig);
     state.selected.sort();
     render();
   }
@@ -514,18 +594,19 @@
 
     if (q.type !== "fill") {
       html += '<div class="opts" role="group">';
-      var letters = Object.keys(q.options || {});
-      for (var k = 0; k < letters.length; k++) {
-        var L = letters[k];
+      var rows = rowsFor(q);
+      for (var k = 0; k < rows.length; k++) {
+        var row = rows[k];
+        var L = row.display;
         var cls = "opt";
-        var sel = state.selected.indexOf(L) >= 0;
+        var sel = state.selected.indexOf(row.original) >= 0;
         if (!state.submitted && sel) cls += " selected";
         if (state.submitted) {
           var noAns = state.lastResult && state.lastResult.noAnswer;
           if (noAns) {
             if (sel) cls += " selected";
           } else {
-            var isAns = (q.answer || []).indexOf(L) >= 0;
+            var isAns = (q.answer || []).indexOf(row.original) >= 0;
             if (isAns) cls += " correct";
             else if (sel) cls += " wrong";
           }
@@ -540,7 +621,7 @@
           '><span class="letter">' +
           L +
           '</span><span class="txt">' +
-          esc(q.options[L]) +
+          esc(row.text) +
           "</span></button>";
       }
       html += "</div>";
@@ -604,12 +685,12 @@
       cls += " ok";
       title = "回答正确";
       if (q.type === "fill") body = "参考答案：" + (q.answer || []).join("；");
-      else body = "正确答案：" + (q.answer || []).join("");
+      else body = "正确答案：" + displayAnswerText(q);
     } else {
       cls += " bad";
       title = "回答错误";
       if (q.type === "fill") body = "参考答案：" + (q.answer || []).join("；");
-      else body = "正确答案：" + (q.answer || []).join("");
+      else body = "正确答案：" + displayAnswerText(q);
     }
     if (q.explanation) body += (body ? "<br>" : "") + esc(q.explanation);
     var flags = q.flagReason || [];
@@ -698,7 +779,7 @@
     }
     if (state.submitted || q.type === "fill") return;
     var k = e.key.toUpperCase();
-    if (q.options && q.options[k]) toggleSelect(k);
+    if (originalOf(q, k)) toggleSelect(k);
   }
 
   /* ---------- boot ---------- */
