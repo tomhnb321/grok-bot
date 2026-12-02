@@ -2,7 +2,9 @@
 (function () {
   "use strict";
 
-  var STORAGE_KEY = "jzgc-pm-quiz-v1";
+  var STORAGE_KEY = "jzgc-pm-quiz-v2";
+  var LEGACY_STORAGE_KEY = "jzgc-pm-quiz-v1";
+  var BRAND_ICON = "img/grok-bot-icon.png";
   var appEl = document.getElementById("app");
   var DATA = null;
   var QUESTIONS = [];
@@ -43,6 +45,19 @@
         store.lastSession = s.lastSession || null;
         store.autoCheck = !!s.autoCheck;
         store.theme = s.theme || "system";
+      } else {
+        // First run of the preview: keep previous correct-rate / wrong book
+        // for question ids that still exist, but do not resume the old sitting
+        // (chapter filters have changed).
+        var legacy = localStorage.getItem(LEGACY_STORAGE_KEY);
+        if (legacy) {
+          var s0 = JSON.parse(legacy);
+          store.answered = s0.answered || {};
+          store.wrong = s0.wrong || {};
+          store.autoCheck = !!s0.autoCheck;
+          store.theme = s0.theme || "system";
+          store.lastSession = null;
+        }
       }
     } catch (e) {}
     state.autoCheck = store.autoCheck;
@@ -80,35 +95,18 @@
     for (var i = 0; i < QUESTIONS.length; i++) if (QUESTIONS[i].id === id) return QUESTIONS[i];
     return null;
   }
-  function matchesSource(q, sid) {
-    if (q.sourceId === sid) return true;
-    var srcs = q.sources || [];
-    for (var i = 0; i < srcs.length; i++) if (srcs[i].id === sid) return true;
-    var also = q.alsoIn || [];
-    for (var j = 0; j < also.length; j++) if (also[j].sourceId === sid) return true;
-    return false;
+  function matchesChapter(q, cid) {
+    return q && q.chapterId === cid;
   }
   function sourceLabel(q) {
-    var num = q.sourceNum ? "第 " + q.sourceNum + " 题" : "";
-    var s = "《" + q.sourceName + "》" + (num ? num : "");
-    var also = q.alsoIn || [];
-    if (also.length) {
-      var extras = [];
-      for (var i = 0; i < also.length; i++) {
-        var a = also[i];
-        if (a.sourceId === q.sourceId && a.sourceNum === q.sourceNum) continue;
-        extras.push("《" + a.sourceName + "》" + (a.sourceNum ? "第 " + a.sourceNum + " 题" : ""));
-      }
-      if (extras.length) s += " · 亦见于 " + extras.join("、");
-    }
-    return s;
+    return q.chapterName || q.sourceName || "";
   }
   function typeLabel(t) {
     return t === "single" ? "单选" : t === "multi" ? "多选" : "填空";
   }
   function filterCount(sid) {
     var n = 0;
-    for (var i = 0; i < QUESTIONS.length; i++) if (matchesSource(QUESTIONS[i], sid)) n++;
+    for (var i = 0; i < QUESTIONS.length; i++) if (matchesChapter(QUESTIONS[i], sid)) n++;
     return n;
   }
   function typeCount(t) {
@@ -203,7 +201,7 @@
     var ids = [];
     for (var i = 0; i < QUESTIONS.length; i++) {
       var q = QUESTIONS[i];
-      if (opts.source && !matchesSource(q, opts.source)) continue;
+      if (opts.source && !matchesChapter(q, opts.source)) continue;
       if (opts.type && q.type !== opts.type) continue;
       if (opts.wrongOnly && !store.wrong[q.id]) continue;
       ids.push(q.id);
@@ -289,6 +287,19 @@
     if (letters.length !== ans.length) return ans.join("");
     letters.sort();
     return letters.join("");
+  }
+  function displayAnswerDetail(q) {
+    if (q.type === "fill") return "参考答案：" + (q.answer || []).join("；");
+    var ans = (q.answer || []).slice();
+    var parts = [];
+    for (var i = 0; i < ans.length; i++) {
+      var d = displayOf(q, ans[i]);
+      var text = q.options && q.options[ans[i]] != null ? q.options[ans[i]] : "";
+      if (d && text) parts.push(d + "　" + text);
+      else if (d) parts.push(d);
+      else parts.push(String(ans[i]));
+    }
+    return "正确答案：" + (parts.length ? parts.join("；") : "（未给出）");
   }
   function startQuiz(opts) {
     var ids = collectIds(opts);
@@ -454,13 +465,7 @@
 
   function renderHome() {
     var st = stats();
-    var sources = ((META && META.sources) || []).slice();
-    var SOURCE_ORDER = ["ca836411","49ad186a","a5133470","c473ba3d","1e886515","36220402","6b9dffa6","535de96e"];
-    sources.sort(function (a, b) {
-      var ia = SOURCE_ORDER.indexOf(a.id); if (ia < 0) ia = 99;
-      var ib = SOURCE_ORDER.indexOf(b.id); if (ib < 0) ib = 99;
-      return ia - ib;
-    });
+    var chapters = ((META && META.chapters) || []).slice();
     var resume = store.lastSession && store.lastSession.order && store.lastSession.order.length;
     var resumeIdx = resume ? Math.min(store.lastSession.index || 0, store.lastSession.order.length - 1) : 0;
     var resumeTxt = resume
@@ -477,9 +482,9 @@
     var html = "";
     html += '<div class="page">';
     html += '<header class="topbar">';
-    html += '<img class="brand-icon" src="img/grok-bot-icon.png" width="36" height="36" alt="" />';
+    html += '<img class="brand-icon" src="' + BRAND_ICON + '" width="36" height="36" alt="" />';
     html += '<div><div class="brand-title">建设工程项目管理刷题</div>';
-    html += '<div class="brand-sub">闭卷复习 · 共 ' + st.total + " 题</div></div>";
+    html += '<div class="brand-sub"><span class="preview-tag">解析试用版</span> · 共 ' + st.total + " 题</div></div>";
     html += '<div class="topbar-actions">';
     html += '<button class="icon-btn" type="button" data-act="theme" aria-label="切换外观">' + themeIcon + "</button>";
     html += "</div></header>";
@@ -511,15 +516,24 @@
     html += typeRow("fill", "填空题", typeCount("fill"));
     html += "</div></section>";
 
-    html += '<section class="sec"><h2 class="sec-h">按章节 / 来源</h2><div class="chap-list">';
-    for (var i = 0; i < sources.length; i++) {
-      var src = sources[i];
-      var n = typeof src.filterCount === "number" ? src.filterCount : filterCount(src.id);
+    html += '<section class="sec"><h2 class="sec-h">按章节</h2><div class="chap-list">';
+    for (var i = 0; i < chapters.length; i++) {
+      var ch = chapters[i];
+      var n = typeof ch.filterCount === "number" ? ch.filterCount : filterCount(ch.id);
+      var sub = "";
+      if (ch.single || ch.multi || ch.fill) {
+        var bits = [];
+        if (ch.single) bits.push("单选 " + ch.single);
+        if (ch.multi) bits.push("多选 " + ch.multi);
+        if (ch.fill) bits.push("填空 " + ch.fill);
+        sub = bits.join(" · ");
+      }
       html +=
         '<button class="chap-card" type="button" data-act="start-source" data-id="' +
-        esc(src.id) +
+        esc(ch.id) +
         '"><span class="t">' +
-        esc(src.name) +
+        esc(ch.name) +
+        (sub ? '<span class="s" style="display:block;font-weight:400;color:var(--muted);font-size:12px;margin-top:2px">' + esc(sub) + "</span>" : "") +
         '</span><span class="count">' +
         n +
         "</span></button>";
@@ -529,7 +543,7 @@
     html += '<div class="foot-actions">';
     html += '<button class="linkish" type="button" data-act="clear">清空本地进度</button>';
     html += "</div>";
-    html += '<p class="fine-print">题目来自课程题库，已去重。数据只保存在这台设备的浏览器里。<br>纯静态页面，可用于 GitHub Pages。</p>';
+    html += '<p class="fine-print">选完并提交后显示解析。题目已去重，并按章节重新归类。<br>作答记录只保存在这台设备的浏览器里。本页是试用版，尚未发布到仓库。</p>';
     html += "</div>";
     appEl.innerHTML = html;
   }
@@ -567,7 +581,7 @@
 
     html += '<div class="tags">';
     html += '<span class="tag muted-fill">' + typeLabel(q.type) + "</span>";
-    html += '<span class="tag">' + esc(q.sourceName) + (q.sourceNum ? " · " + q.sourceNum : "") + "</span>";
+    html += '<span class="tag">' + esc(q.chapterName || q.sourceName || "") + "</span>";
     if (q.flagged) html += '<span class="tag warn">待核</span>';
     if (q.noAnswer || !((q.answer && q.answer.length) || q.type === "never")) {
       if (q.type !== "fill" && (!q.answer || !q.answer.length)) html += '<span class="tag warn">无答案</span>';
@@ -676,28 +690,32 @@
     var r = state.lastResult || {};
     var cls = "feedback";
     var title = "";
-    var body = "";
+    var answerLine = "";
     if (r.noAnswer) {
       cls += " na";
       title = "原文件未给出答案";
-      body = "本题不记分，也没有写入错题本。请对照教材自行判断。";
+      answerLine = "本题不记分，也没有写入错题本。下面只讲解考点，不作为正式答案。";
     } else if (r.correct) {
       cls += " ok";
       title = "回答正确";
-      if (q.type === "fill") body = "参考答案：" + (q.answer || []).join("；");
-      else body = "正确答案：" + displayAnswerText(q);
+      answerLine = displayAnswerDetail(q);
     } else {
       cls += " bad";
       title = "回答错误";
-      if (q.type === "fill") body = "参考答案：" + (q.answer || []).join("；");
-      else body = "正确答案：" + displayAnswerText(q);
+      answerLine = displayAnswerDetail(q);
     }
-    if (q.explanation) body += (body ? "<br>" : "") + esc(q.explanation);
+    var html = '<div class="' + cls + '"><div class="h">' + title + "</div>";
+    if (answerLine) html += '<div class="b answer-line">' + esc(answerLine) + "</div>";
+    if (q.explanation) {
+      html +=
+        '<div class="explain"><div class="explain-h">解析</div><div class="explain-b">' +
+        esc(q.explanation) +
+        "</div></div>";
+    }
     var flags = q.flagReason || [];
     if (flags.length) {
-      body += (body ? "<br>" : "") + "待核说明：" + flags.map(esc).join("；");
+      html += '<div class="flag-note">待核说明：' + flags.map(esc).join("；") + "</div>";
     }
-    var html = '<div class="' + cls + '"><div class="h">' + title + '</div><div class="b">' + body + "</div>";
     html += '<div class="src">' + esc(sourceLabel(q)) + "</div></div>";
     return html;
   }
